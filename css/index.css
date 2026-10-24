@@ -6,15 +6,21 @@ Author: Templates On Web
 Author URI: http://templateonweb.com/
 Licence: <a href="http://www.templateonweb.com/terms.php?v=content&contentid=152">Website Template Licence</a>
 */
+
+/**form other site****/
+
 /*********************center_home****************/
 .center_home{
-   background-image: url(../img/1.jpg);
-   background-position:center;
+   background-image: url(../img/1.png);
+   background-position:TOP;
+   border-right:24px solid #ffffff;
+   border-left:24px solid #ffffff;
+   border-bottom:5px solid #ffffff;
   }
 .center_hm{
  background:#00000075;
  padding-top:110px;
- padding-bottom:120px; 
+ padding-bottom:220px; 
   }
 .center_h1 h2{
   color:#f1d68f;
@@ -32,10 +38,51 @@ color:#fff;
 
 /*********************center_home_end****************/
 
+/*********************MARQUEE****************/
+
+.marquee{
+    background:#05748d;color:#FBF6EE;
+    overflow:hidden;white-space:nowrap;padding:10px 0;
+    border-bottom:1px solid var(--ink);
+    border-right:24px solid #ffffff;
+   border-left:24px solid #ffffff;
+   border-bottom:2px solid #dbf119;
+  }
+  .marquee-track{display:inline-block;animation:scroll 28s linear infinite;font-family:var(--mono);font-size:13px;letter-spacing:0.08em;text-transform:uppercase;}
+  .marquee-track span{margin:0 22px;}
+  @keyframes scroll{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+
+
+  /* ANATOMY / SIGNATURE SECTION */
+  .anatomy{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .anatomy-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:50px;align-items:center;}
+  .anatomy-svg-wrap{position:relative;}
+  .anatomy-labels{display:flex;flex-direction:column;gap:0;}
+  .anatomy-item{
+    display:grid;grid-template-columns:56px 1fr;gap:18px;
+    padding:22px 0;border-top:1px solid var(--line);
+    opacity:0; transform:translateY(14px);
+    transition:opacity .6s ease, transform .6s ease;
+  }
+  .anatomy-item.in{opacity:1;transform:translateY(0);}
+  .anatomy-item:last-child{border-bottom:1px solid var(--line);}
+  .anatomy-item .tag{
+    font-family:var(--mono);font-size:11px;color:var(--rust);
+    border:1px solid var(--rust);border-radius:50%;
+    width:32px;height:32px;display:flex;align-items:center;justify-content:center;
+  }
+  .anatomy-item h3{font-size:16px;text-transform:none;font-weight:600;font-family:var(--body);color:var(--ink);}
+  .anatomy-item p{margin:6px 0 0;color:var(--steel);font-size:14.5px;line-height:1.55;}
+
+  /*********************MARQUEE_end****************/
+
 /*********************keywords****************/
 #keywords{
-   background-image: url(../img/2.jpg);
+   background-image: url(../img/2.png);
    background-position:center;
+   border-right:24px solid #ffffff;
+   border-left:24px solid #ffffff;
+   border-bottom:5px solid #ffffff;
   }
 .keywords_m{
   padding-top:50px;
@@ -75,6 +122,9 @@ color:#000;
 #about_home{
 padding-top:30px;
 padding-bottom:60px;  
+border-right:24px solid #ffffff;
+border-left:24px solid #ffffff;
+border-bottom:5px solid #ffffff;
   }
 .about_h hr{
   border-color:#f3b204;
@@ -101,8 +151,11 @@ margin-top:25px;
 
 /*********************timeline****************/
 #timeline{
-   background-image: url(../img/5.jpg);
-   background-position:center;
+   background-image: url(../img/5.png);
+   background-position:top;
+   border-right:24px solid #ffffff;
+   border-left:24px solid #ffffff;
+   border-bottom:5px solid #ffffff;
   }
 #timeline .about_h h3{
   color:#fff;
@@ -110,7 +163,7 @@ margin-top:25px;
 .timeline_m{
   background:#000000ba;
   padding-top:40px;
-  padding-bottom:50px;
+  padding-bottom:40px;
   }
 .about_h1ll h4{
  color:#f1d68f;
@@ -146,15 +199,17 @@ padding:20px 10px;
 
 /*********************category****************/
 #category{
- padding-top:40px;
- padding-bottom:40px; 
+border-right:24px solid #ffffff;
+border-left:24px solid #ffffff;
+border-bottom:5px solid #ffffff; 
+background:#e1e0e0;
+height: 780px;
   }
 .cat_1i img{
- height:300px; 
+ height: 300px;
+ border: 2px solid #05748d;
   }
-.cat_1im{
- position:relative; 
-  }
+
 .cat_1i1 {
  background:#0000009e; 
  padding:20px 15px;
@@ -177,6 +232,7 @@ padding:20px 10px;
 .cat_1im:hover  .cat_1i1{
 display:block;
 cursor:pointer; 
+
  }
 .rmg{
  margin-top:40px; 

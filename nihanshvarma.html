@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nihansh Global Traders — Coconut, Fully Exported</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#10201A;
+    --paper:#E9EDE4;
+    --card:#FCFBF6;
+    --palm:#1B4A34;
+    --palm-2:#12341F;
+    --rust:#B04E1E;
+    --lime:#9CC33B;
+    --steel:#55625B;
+    --line: rgba(16,32,26,0.14);
+    --radius: 4px;
+    --display: 'Archivo Expanded', sans-serif;
+    --body: 'IBM Plex Sans', sans-serif;
+    --mono: 'IBM Plex Mono', monospace;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--body);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img,svg{max-width:100%;display:block;}
+  a{color:inherit;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  h1,h2,h3{font-family:var(--display);font-weight:800;margin:0;letter-spacing:-0.01em;text-transform:uppercase;}
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--rust);
+    display:flex;align-items:center;gap:10px;
+    margin-bottom:14px;
+  }
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--rust);display:inline-block;}
+  .btn{
+    font-family:var(--mono);
+    font-size:13px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    text-decoration:none;
+    padding:14px 26px;
+    border-radius:var(--radius);
+    border:1.5px solid var(--ink);
+    display:inline-flex;align-items:center;gap:8px;
+    cursor:pointer;
+    background:none;
+    transition:transform .15s ease, background .2s ease, color .2s ease;
+  }
+  .btn-solid{background:var(--rust);border-color:var(--rust);color:#FBF6EE;}
+  .btn-solid:hover{transform:translateY(-2px);}
+  .btn-ghost-light{border-color:rgba(251,246,238,0.5);color:#FBF6EE;}
+  .btn-ghost-light:hover{background:rgba(251,246,238,0.12);}
+  .btn:focus-visible{outline:2px solid var(--lime);outline-offset:2px;}
+
+  /* HEADER */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:linear-gradient(110deg, #DCEFC9 0%, #E7F3D8 55%, #EEF3E1 100%);
+    border-bottom:none;
+  }
+  header::after{
+    content:"";display:block;height:4px;width:100%;
+    background:linear-gradient(90deg, var(--rust) 0%, var(--lime) 50%, var(--rust) 100%);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;}
+  .logo{text-decoration:none;display:flex;align-items:center;gap:12px;}
+  .logo-text{font-family:var(--display);font-weight:900;font-size:20px;letter-spacing:0.01em;color:var(--ink);line-height:1.05;display:flex;flex-direction:column;}
+  .logo-text span{color:var(--rust);}
+  .logo-text .sub{font-family:var(--mono);font-weight:400;font-size:9.5px;letter-spacing:0.16em;color:var(--steel);text-transform:uppercase;margin-top:3px;}
+  .nav-links{display:flex;gap:32px;align-items:center;}
+  .nav-links a{
+    font-family:var(--mono);font-size:13px;text-decoration:none;color:var(--steel);
+    letter-spacing:0.04em;text-transform:uppercase;
+    padding-bottom:2px;border-bottom:1px solid transparent;
+    transition:border-color .2s, color .2s;
+  }
+  .nav-links a:hover{color:var(--ink);border-color:var(--rust);}
+  .nav-cta{display:none;}
+  .burger{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+  .burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;}
+
+  /* HERO */
+  .hero{
+    background:var(--ink);
+    background-image:
+      radial-gradient(circle at 85% 15%, rgba(156,195,59,0.12), transparent 45%),
+      radial-gradient(circle at 10% 90%, rgba(176,78,30,0.15), transparent 40%);
+    color:#F4F1E6;
+    padding:96px 0 0;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:40px;align-items:center;}
+  .hero h1{
+    font-size:clamp(42px, 6.4vw, 84px);
+    line-height:0.98;
+    color:#FBF6EE;
+  }
+  .hero h1 em{font-style:normal;color:var(--lime);}
+  .hero p.lede{
+    font-size:18px;line-height:1.6;color:rgba(244,241,230,0.72);
+    max-width:44ch;margin:22px 0 34px;
+  }
+  .hero-ctas{display:flex;gap:16px;flex-wrap:wrap;}
+  .coco-illustration{width:100%;max-width:420px;justify-self:end;}
+  .stamp{
+    position:absolute; top:110px; right:6%;
+    font-family:var(--mono); font-size:11px; letter-spacing:0.12em;
+    color:var(--lime); border:1.5px solid var(--lime);
+    padding:6px 10px; border-radius:3px; transform:rotate(6deg);
+    opacity:0.85;
+  }
+
+  .stat-strip{
+    margin-top:70px;
+    border-top:1px solid rgba(244,241,230,0.16);
+    display:grid;grid-template-columns:repeat(4,1fr);
+  }
+  .stat{padding:26px 28px;border-right:1px solid rgba(244,241,230,0.16);}
+  .stat:last-child{border-right:none;}
+  .stat .num{font-family:var(--mono);font-size:clamp(24px,3vw,34px);color:var(--lime);font-weight:600;}
+  .stat .lbl{font-family:var(--mono);font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(244,241,230,0.55);margin-top:4px;}
+
+  /* MARQUEE */
+  .marquee{
+    background:var(--rust);color:#FBF6EE;
+    overflow:hidden;white-space:nowrap;padding:10px 0;
+    border-bottom:1px solid var(--ink);
+  }
+  .marquee-track{display:inline-block;animation:scroll 28s linear infinite;font-family:var(--mono);font-size:13px;letter-spacing:0.08em;text-transform:uppercase;}
+  .marquee-track span{margin:0 22px;}
+  @keyframes scroll{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+
+  section{padding:100px 0;}
+  .section-head{max-width:640px;margin-bottom:56px;}
+  .section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.05;}
+  .section-head p{color:var(--steel);font-size:16px;line-height:1.65;margin-top:16px;max-width:52ch;}
+
+  /* ANATOMY / SIGNATURE SECTION */
+  .anatomy{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .anatomy-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:50px;align-items:center;}
+  .anatomy-svg-wrap{position:relative;}
+  .anatomy-labels{display:flex;flex-direction:column;gap:0;}
+  .anatomy-item{
+    display:grid;grid-template-columns:56px 1fr;gap:18px;
+    padding:22px 0;border-top:1px solid var(--line);
+    opacity:0; transform:translateY(14px);
+    transition:opacity .6s ease, transform .6s ease;
+  }
+  .anatomy-item.in{opacity:1;transform:translateY(0);}
+  .anatomy-item:last-child{border-bottom:1px solid var(--line);}
+  .anatomy-item .tag{
+    font-family:var(--mono);font-size:11px;color:var(--rust);
+    border:1px solid var(--rust);border-radius:50%;
+    width:32px;height:32px;display:flex;align-items:center;justify-content:center;
+  }
+  .anatomy-item h3{font-size:16px;text-transform:none;font-weight:600;font-family:var(--body);color:var(--ink);}
+  .anatomy-item p{margin:6px 0 0;color:var(--steel);font-size:14.5px;line-height:1.55;}
+
+  /* PRODUCTS */
+  .products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .pcard{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 24px 22px;position:relative;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .pcard:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(16,32,26,0.1);}
+  .pcard .cat{
+    font-family:var(--mono);font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;
+    background:var(--palm);color:#F4F1E6;padding:4px 9px;border-radius:2px;display:inline-block;
+  }
+  .pcard h3{font-family:var(--body);text-transform:none;font-weight:600;font-size:19px;margin:16px 0 6px;}
+  .pcard .desc{color:var(--steel);font-size:14px;line-height:1.55;margin-bottom:18px;}
+  .pcard .spec{
+    font-family:var(--mono);font-size:11.5px;color:var(--ink);
+    border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:5px;
+  }
+  .pcard .spec div{display:flex;justify-content:space-between;color:var(--steel);}
+  .pcard .spec div b{color:var(--ink);font-weight:600;}
+
+  /* PROCESS */
+  .process{background:var(--palm-2);color:#F4F1E6;}
+  .process .section-head p{color:rgba(244,241,230,0.65);}
+  .process .section-head h2{color:#FBF6EE;}
+  .process-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;}
+  .process-row::before{
+    content:"";position:absolute;top:19px;left:0;right:0;height:1px;background:rgba(244,241,230,0.2);
+  }
+  .pstep{position:relative;padding-right:24px;}
+  .pstep .idx{
+    font-family:var(--mono);font-size:13px;color:var(--palm-2);
+    background:var(--lime);width:40px;height:40px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-weight:600;
+    position:relative;z-index:2;margin-bottom:22px;
+  }
+  .pstep h3{font-size:17px;font-family:var(--body);text-transform:none;font-weight:600;color:#FBF6EE;}
+  .pstep p{color:rgba(244,241,230,0.6);font-size:14px;line-height:1.6;margin-top:8px;}
+
+  /* QUALITY */
+  .quality-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  .qcell{background:var(--paper);padding:26px 22px;}
+  .qcell .mark{font-family:var(--mono);color:var(--rust);font-size:13px;margin-bottom:10px;}
+  .qcell h3{font-family:var(--body);text-transform:none;font-size:15px;font-weight:600;}
+  .qcell p{font-size:13px;color:var(--steel);margin-top:6px;line-height:1.5;}
+
+  /* REACH */
+  .reach-list{display:flex;flex-wrap:wrap;gap:12px;}
+  .reach-tag{
+    font-family:var(--mono);font-size:13px;letter-spacing:0.03em;
+    border:1px solid var(--ink);border-radius:20px;padding:9px 18px;
+    background:var(--card);
+  }
+
+  /* CONTACT */
+  .contact{background:var(--ink);color:#F4F1E6;}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;}
+  .contact .section-head h2{color:#FBF6EE;}
+  .contact .section-head p{color:rgba(244,241,230,0.62);}
+  .field{margin-bottom:18px;}
+  .field label{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:rgba(244,241,230,0.55);display:block;margin-bottom:8px;}
+  .field input, .field textarea{
+    width:100%;background:rgba(244,241,230,0.06);border:1px solid rgba(244,241,230,0.22);
+    border-radius:3px;padding:12px 14px;color:#F4F1E6;font-family:var(--body);font-size:14px;
+  }
+  .field input:focus, .field textarea:focus{outline:2px solid var(--lime);outline-offset:1px;border-color:transparent;}
+  .field textarea{resize:vertical;min-height:100px;}
+  .contact-info{display:flex;flex-direction:column;gap:26px;justify-content:center;}
+  .cinfo-row{display:flex;gap:16px;align-items:flex-start;}
+  .cinfo-row .k{font-family:var(--mono);font-size:11px;color:var(--lime);letter-spacing:0.08em;text-transform:uppercase;width:90px;flex-shrink:0;padding-top:2px;}
+  .cinfo-row .v{font-size:15px;color:#F4F1E6;}
+  .cinfo-row .v small{display:block;color:rgba(244,241,230,0.5);font-size:12.5px;margin-top:3px;}
+
+  footer{background:var(--ink);border-top:1px solid rgba(244,241,230,0.15);padding:28px 0;}
+  .foot-row{display:flex;justify-content:space-between;align-items:center;color:rgba(244,241,230,0.5);font-family:var(--mono);font-size:12px;}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .marquee-track{animation:none;}
+    .reveal, .anatomy-item{opacity:1 !important;transform:none !important;transition:none !important;}
+  }
+
+  @media (max-width: 920px){
+    .nav-links{display:none;}
+    .burger{display:block;}
+    .hero-grid{grid-template-columns:1fr;}
+    .coco-illustration{justify-self:start;max-width:280px;margin-top:36px;}
+    .stamp{display:none;}
+    .stat-strip{grid-template-columns:repeat(2,1fr);}
+    .stat:nth-child(2){border-right:none;}
+    .anatomy-grid{grid-template-columns:1fr;}
+    .products-grid{grid-template-columns:repeat(2,1fr);}
+    .process-row{grid-template-columns:repeat(2,1fr);row-gap:36px;}
+    .process-row::before{display:none;}
+    .quality-grid{grid-template-columns:repeat(2,1fr);}
+    .contact-grid{grid-template-columns:1fr;gap:36px;}
+  }
+  @media (max-width: 560px){
+    .products-grid{grid-template-columns:1fr;}
+    .quality-grid{grid-template-columns:1fr;}
+    .process-row{grid-template-columns:1fr;}
+    section{padding:70px 0;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">
+      <span class="logo-text">NIHANSH<span>.</span><span class="sub">Global Traders</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">Origin</a>
+      <a href="#products">Catalog</a>
+      <a href="#process">Process</a>
+      <a href="#quality">Quality</a>
+      <a href="#reach">Markets</a>
+      <a href="#contact" class="btn btn-solid" style="padding:9px 18px;">Get Quote</a>
+    </nav>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow" style="color:var(--lime);">
+          <span style="width:22px;height:2px;background:var(--lime);display:inline-block;"></span>
+          Grown in Andhra Pradesh's coconut belt
+        </div>
+        <h1>Every part<br>has a <em>port.</em></h1>
+        <p class="lede">Nihansh Global Traders sources, processes and exports the full coconut — water, kernel, oil, shell and husk — from Andhra Pradesh's coconut belt to buyers across the world. Inspired by Kalpavriksha, the tree that wastes nothing.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-solid">Request a Quote →</a>
+          <a href="#products" class="btn btn-ghost-light">View Catalog</a>
+        </div>
+      </div>
+      <svg class="coco-illustration" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="160" cy="160" r="140" fill="#1B4A34" opacity="0.35"/>
+        <circle cx="160" cy="160" r="112" fill="#1B4A34" opacity="0.55"/>
+        <circle cx="160" cy="160" r="82" fill="#3E2A1C" opacity="0.7"/>
+        <circle cx="160" cy="160" r="58" fill="#F4F1E6" opacity="0.92"/>
+        <circle cx="160" cy="160" r="26" fill="#9CC33B" opacity="0.85"/>
+        <g stroke="#F4F1E6" stroke-opacity="0.3">
+          <line x1="160" y1="20" x2="160" y2="300"/>
+          <line x1="20" y1="160" x2="300" y2="160"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="stat-strip">
+      <div class="stat"><div class="num">04</div><div class="lbl">Product Lines</div></div>
+      <div class="stat"><div class="num">12+</div><div class="lbl">Export Markets</div></div>
+      <div class="stat"><div class="num">300T</div><div class="lbl">Annual Capacity</div></div>
+      <div class="stat"><div class="num">FSSAI</div><div class="lbl">Registered Unit</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>TENDER COCONUT WATER</span><span>·</span><span>VIRGIN COCONUT OIL</span><span>·</span><span>DESICCATED COCONUT</span><span>·</span><span>COPRA</span><span>·</span><span>COIR FIBER</span><span>·</span><span>ACTIVATED SHELL CHARCOAL</span><span>·</span>
+    <span>TENDER COCONUT WATER</span><span>·</span><span>VIRGIN COCONUT OIL</span><span>·</span><span>DESICCATED COCONUT</span><span>·</span><span>COPRA</span><span>·</span><span>COIR FIBER</span><span>·</span><span>ACTIVATED SHELL CHARCOAL</span><span>·</span>
+  </div>
+</div>
+
+<section class="anatomy" id="about">
+  <div class="wrap">
+    <div class="anatomy-grid">
+      <div class="anatomy-svg-wrap">
+        <svg viewBox="0 0 380 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of a coconut showing husk, shell, kernel and water">
+          <circle cx="190" cy="190" r="170" fill="#1B4A34"/>
+          <circle cx="190" cy="190" r="170" fill="none" stroke="#10201A" stroke-width="1"/>
+          <circle cx="190" cy="190" r="132" fill="#4A3524"/>
+          <circle cx="190" cy="190" r="96" fill="#FCFBF6"/>
+          <circle cx="190" cy="190" r="40" fill="#E9EDE4"/>
+          <line x1="190" y1="190" x2="360" y2="70" stroke="#10201A" stroke-width="1"/>
+          <line x1="190" y1="190" x2="20" y2="80" stroke="#10201A" stroke-width="1"/>
+          <line x1="190" y1="190" x2="345" y2="300" stroke="#10201A" stroke-width="1"/>
+          <line x1="190" y1="190" x2="30" y2="310" stroke="#10201A" stroke-width="1"/>
+          <circle cx="360" cy="70" r="3" fill="#B04E1E"/>
+          <circle cx="20" cy="80" r="3" fill="#B04E1E"/>
+          <circle cx="345" cy="300" r="3" fill="#B04E1E"/>
+          <circle cx="30" cy="310" r="3" fill="#B04E1E"/>
+        </svg>
+      </div>
+      <div>
+        <div class="eyebrow">The Kalpavriksha Principle</div>
+        <h2 style="font-size:28px;margin-bottom:18px;">One coconut. Four exportable layers.</h2>
+        <div class="anatomy-labels" id="anatomyLabels">
+          <div class="anatomy-item"><div class="tag">01</div><div><h3>Husk → Coir &amp; Fiber</h3><p>Processed into coir yarn, rope and geo-textile fiber for horticulture and packaging buyers.</p></div></div>
+          <div class="anatomy-item"><div class="tag">02</div><div><h3>Shell → Activated Charcoal</h3><p>Kiln-processed into shell charcoal and activated carbon for filtration and industrial use.</p></div></div>
+          <div class="anatomy-item"><div class="tag">03</div><div><h3>Kernel → Oil, Milk &amp; Desiccated Coconut</h3><p>Cold-pressed virgin oil, canned coconut milk and desiccated coconut for food manufacturers.</p></div></div>
+          <div class="anatomy-item"><div class="tag">04</div><div><h3>Water → Tender Coconut Water</h3><p>Flash-chilled and packed at source within hours of harvest for beverage buyers.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Catalog</div>
+      <h2>Built for container-scale orders.</h2>
+      <p>Every listing ships with a spec sheet. Custom packaging, private labeling and mixed-container loads available on request.</p>
+    </div>
+    <div class="products-grid">
+      <div class="pcard reveal">
+        <span class="cat">Beverage</span>
+        <h3>Tender Coconut Water</h3>
+        <p class="desc">Naturally sweet, unflavored, no additives. Packed in Tetra Pak, cans or bulk drums.</p>
+        <div class="spec">
+          <div>HS Code <b>2009.89</b></div>
+          <div>Shelf Life <b>12 months</b></div>
+          <div>MOQ <b>1 × 20ft FCL</b></div>
+        </div>
+      </div>
+      <div class="pcard reveal">
+        <span class="cat">Oil</span>
+        <h3>Cold-Pressed Virgin Coconut Oil</h3>
+        <p class="desc">Single-origin, unrefined, extracted within 24 hours of husking for low acidity.</p>
+        <div class="spec">
+          <div>HS Code <b>1513.11</b></div>
+          <div>Free Fatty Acid <b>&lt; 0.5%</b></div>
+          <div>MOQ <b>500 L</b></div>
+        </div>
+      </div>
+      <div class="pcard reveal">
+        <span class="cat">Dried</span>
+        <h3>Desiccated Coconut</h3>
+        <p class="desc">Fine, medium or shredded grades. Sulphur-free, sun and mechanically dried.</p>
+        <div class="spec">
+          <div>HS Code <b>0801.11</b></div>
+          <div>Moisture <b>&lt; 3%</b></div>
+          <div>MOQ <b>1 MT</b></div>
+        </div>
+      </div>
+      <div class="pcard reveal">
+        <span class="cat">Bulk</span>
+        <h3>Copra (Milling &amp; Edible Grade)</h3>
+        <p class="desc">Sun-dried and kiln-dried copra, graded by oil content for milling buyers.</p>
+        <div class="spec">
+          <div>HS Code <b>1203.00</b></div>
+          <div>Oil Content <b>65%+</b></div>
+          <div>MOQ <b>5 MT</b></div>
+        </div>
+      </div>
+      <div class="pcard reveal">
+        <span class="cat">Fiber</span>
+        <h3>Coir Fiber &amp; Pith</h3>
+        <p class="desc">Bristle, mattress and mixed-grade coir fiber, plus compressed coco-peat blocks.</p>
+        <div class="spec">
+          <div>HS Code <b>5305.00</b></div>
+          <div>Format <b>Bales / Blocks</b></div>
+          <div>MOQ <b>1 × 40ft FCL</b></div>
+        </div>
+      </div>
+      <div class="pcard reveal">
+        <span class="cat">Industrial</span>
+        <h3>Coconut Shell Charcoal</h3>
+        <p class="desc">Hard-burnt shell charcoal for BBQ briquettes and activated carbon manufacturing.</p>
+        <div class="spec">
+          <div>HS Code <b>4402.90</b></div>
+          <div>Fixed Carbon <b>75%+</b></div>
+          <div>MOQ <b>10 MT</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="color:var(--lime);"><span style="width:22px;height:2px;background:var(--lime);display:inline-block;"></span>From Farm to Container</div>
+      <h2>Four checkpoints, every batch.</h2>
+    </div>
+    <div class="process-row">
+      <div class="pstep reveal"><div class="idx">01</div><h3>Sourcing</h3><p>Harvested from partner farms across Andhra Pradesh's coconut belt within a fixed radius of the processing unit.</p></div>
+      <div class="pstep reveal"><div class="idx">02</div><h3>Processing</h3><p>Sorted, husked and processed same-day to preserve freshness and oil quality.</p></div>
+      <div class="pstep reveal"><div class="idx">03</div><h3>Quality Check</h3><p>Batch-tested for moisture, purity and grade before packing.</p></div>
+      <div class="pstep reveal"><div class="idx">04</div><h3>Export Packing</h3><p>Palletized and container-loaded to destination-market packaging standards.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="quality">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Quality &amp; Compliance</div>
+      <h2>Documentation, ready before you ask.</h2>
+      <p>Sample checklist — swap in your unit's actual certifications and registration numbers.</p>
+    </div>
+    <div class="quality-grid reveal">
+      <div class="qcell"><div class="mark">✓</div><h3>FSSAI Registered</h3><p>Food safety registration for the processing unit.</p></div>
+      <div class="qcell"><div class="mark">✓</div><h3>Batch Traceability</h3><p>Every shipment traced back to source farms.</p></div>
+      <div class="qcell"><div class="mark">✓</div><h3>Lab-Tested Grades</h3><p>Moisture, oil content and purity verified per batch.</p></div>
+      <div class="qcell"><div class="mark">✓</div><h3>Export Documentation</h3><p>Phytosanitary and certificate of origin handled per shipment.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reach">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Where We Ship</div>
+      <h2>Current &amp; open markets.</h2>
+      <p>Sample list — edit to reflect the markets you actually serve or are opening.</p>
+    </div>
+    <div class="reach-list reveal">
+      <span class="reach-tag">Middle East</span>
+      <span class="reach-tag">Southeast Asia</span>
+      <span class="reach-tag">East Africa</span>
+      <span class="reach-tag">Western Europe</span>
+      <span class="reach-tag">North America</span>
+      <span class="reach-tag">Open to new markets</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <div class="section-head reveal" style="margin-bottom:32px;">
+          <div class="eyebrow" style="color:var(--lime);"><span style="width:22px;height:2px;background:var(--lime);display:inline-block;"></span>Get a Quote</div>
+          <h2>Tell us what you need shipped.</h2>
+        </div>
+        <form class="reveal" onsubmit="return false;">
+          <div class="field"><label for="name">Name</label><input id="name" type="text" placeholder="Your full name"></div>
+          <div class="field"><label for="company">Company</label><input id="company" type="text" placeholder="Business / buyer name"></div>
+          <div class="field"><label for="product">Product &amp; Quantity</label><input id="product" type="text" placeholder="e.g. Virgin coconut oil, 2 MT / month"></div>
+          <div class="field"><label for="msg">Message</label><textarea id="msg" placeholder="Destination port, packaging needs, timeline..."></textarea></div>
+          <button type="submit" class="btn btn-solid">Send Inquiry →</button>
+        </form>
+      </div>
+      <div class="contact-info reveal">
+        <div class="cinfo-row"><div class="k">Unit</div><div class="v">Coconut belt, Andhra Pradesh, India<small>Exact address — add here</small></div></div>
+        <div class="cinfo-row"><div class="k">Phone</div><div class="v">+91 00000 00000<small>Replace with your business line</small></div></div>
+        <div class="cinfo-row"><div class="k">Email</div><div class="v">export@nihanshglobaltraders.com<small>Replace with your inbox</small></div></div>
+        <div class="cinfo-row"><div class="k">Hours</div><div class="v">Mon–Sat, 9:00–18:00 IST</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>NIHANSH GLOBAL TRADERS — COCONUT, FULLY EXPORTED</span>
+    <span>© 2026 · SAMPLE SITE, EDIT FREELY</span>
+  </div>
+</footer>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal, .anatomy-item');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:0.15});
+  revealEls.forEach(el=>io.observe(el));
+
+  const burger = document.querySelector('.burger');
+  const navLinks = document.querySelector('.nav-links');
+  burger.addEventListener('click', ()=>{
+    const open = navLinks.style.display === 'flex';
+    navLinks.style.display = open ? 'none' : 'flex';
+    navLinks.style.cssText += open ? '' : 'position:absolute;top:100%;left:0;right:0;background:#E7F3D8;flex-direction:column;padding:20px 28px;border-bottom:3px solid var(--rust);gap:18px;';
+  });
+</script>
+
+</body>
+</html>

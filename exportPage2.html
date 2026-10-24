@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Seller</title>
+	<link href="https://fonts.googleapis.com/css?family=Righteous&display=swap" rel="stylesheet">
+	<link href="css/bootstrap.min.css" rel="stylesheet">
+	<link href="css/global.css" rel="stylesheet">
+	<link href="css/import.css" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+	<script src="js/jquery-2.1.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+  </head>
+  <script>
+$(document).ready(function(){
+  $('body').append('<div id="toTop" class="btn btn-info"><span class="glyphicon glyphicon-chevron-up"></span> Back to Top</div>');
+	$(window).scroll(function () {
+		if ($(this).scrollTop() != 0) {
+			$('#toTop').fadeIn();
+		} else {
+			$('#toTop').fadeOut();
+		}
+	}); 
+$('#toTop').click(function(){
+	$("html, body").animate({ scrollTop: 0 }, 600);
+	return false;
+});
+});
+
+</script>
+  
+<body>
+<section id="top">
+ <div class="container">
+  <div class="row">
+   <div class="top_i clearfix">
+	<div class="col-sm-2">
+	 <div class="top_i1 clearfix">
+	    <h5><i class="fa fa-phone"></i> +91 9502888090</h5>
+	 </div> 
+	</div>
+	<div class="col-sm-2">
+	 <div class="top_i1 clearfix">
+	    <h5><a href="#"><i class="fa fa-envelope"></i> info@gmail.com</a></h5>
+	 </div> 
+	</div>
+	<div class="col-sm-6">
+	 <div class="top_i2 clearfix">
+	    <h5 style="text-align: right;"><i class="fa fa-lock"></i> <a href="#">Log In</a> OR <a href="#">Register</a></h5>
+	 </div> 
+	</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="header" class="clearfix">
+	
+	<!-- 
+	<p>
+			<img src="img/logo.png" alt="Logo" width="300" height="100" />
+		</p>
+	<nav class="navbar">
+		
+      <div class="container">
+             Brand and toggle get grouped for better mobile display 
+            <div class="navbar-header page-scroll">            
+                <a class="navbar-brand" href="index.html"></a>
+            </div>
+			--> 
+            <!-- Collect the nav links, forms, and other content for toggling -->
+          <!--  <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1"> 
+				
+                <ul class="nav navbar-nav navbar-right"> -->
+					<ul class="nav navbar-nav">
+				<li>
+					<img src="img/logo.png" style="display: block; margin: 0;height:100px;width:350px;float: left;" >
+				</li>
+				    <li>
+                        <a class="tag_m" href="index.html"></a>
+                    </li>
+					<li>
+                        <a class="tag_m" href="index.html"></a>
+                    </li>
+					
+                    <li>
+                        <a class="tag_m" href="index.html">Home</a>
+                    </li>
+                     
+                    <li>
+                        <a class="tag_m" href="about.html">About Us</a>
+                    </li>
+					
+					<li>
+                        <a class="tag_m" href="import.html">Import</a>
+                    </li>
+					
+                    
+					<li>
+                        <a class="tag_m" href="export.html">Export</a>
+                    </li>
+					
+					<li class="dropdown">
+                     <a href="#" class="dropdown-toggle tag_m" data-toggle="dropdown">Product <b class="caret"></b></a>
+                     <ul class="dropdown-menu drop_m" class="drop_m1">
+                        <li><a href="product.html" style="color: #05748d;font-weight:bold;background-color: #f8f8f8;">Product</a></li>
+                        <li><a href="product_detail.html" style="color: #05748d;font-weight:bold;">Product Detail</a></li>
+                       </ul>
+                  </li>
+					
+					<li class="dropdown">
+                     <a href="#" class="dropdown-toggle tag_m" data-toggle="dropdown">Blog <b class="caret"></b></a>
+                     <ul class="dropdown-menu drop_m">
+                        <li><a href="blog.html" style="color: #05748d;font-weight:bold;">Blog</a></li>
+                        <li><a href="blog_detail.html" style="color: #05748d;font-weight:bold;">Blog Detail</a></li>
+                       </ul>
+                  </li>
+					<li>
+                        <a class="tag_m" href="contact.html">Contact</a>
+                    </li>
+                </ul>				 
+            </div>
+            <!-- /.navbar-collapse -->
+        </div>
+	</img>
+        <!-- /.container-fluid -->
+    </nav>
+</section>
+
+<section id="center" class="center_about clearfix">
+  <div class="container">
+   <div class="row">
+    <div class="center_about_1 text-center clearfix">
+	  <h2 class="mgt">EXPORT</h2>
+	</div>
+   </div>
+  </div>
+</section>
+
+<section id="about_page">
+ <div class="container">
+  <div class="row">
+   <div class="about_page_t clearfix">
+    <div class="col-sm-12">
+	 <div class="col-sm-6 space_left">
+	  <ul class="mgt">
+	   <li>Home <i class="fa fa-chevron-right"></i> </li>
+	   <li><a href="#">Export</a> </li>
+	  </ul>
+	 </div>
+	 <div class="col-sm-6 space_right">
+	  <div class="input-group">
+			<input type="text" class="form-control" placeholder="Keywords">
+			<span class="input-group-btn">
+			 <button class="btn btn-primary" type="button">
+			  SEARCH</button>
+			</span>
+		  </div>
+	 </div>
+	</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="exportPage2" class="clearfix">
+ <div class="container">
+  <div class="row">
+   <div class="import_m clearfix">
+     <div class="about_h text-center clearfix">
+		<div class="col-sm-12">
+		 <h3>EXPORT PRODUCT</h3>
+		 <hr>
+		</div>
+   </div>
+     <div class="import_i clearfix">
+	  <div class="col-sm-4">
+	   <div class="import_ii text-center clearfix" id="ExportsFrame">
+	     <img src="img/6-1.png" class="iw" alt="abc">
+		 <h4><a class="c_text" href="#">Crude Coconut Oil #151311</a></h4>
+		 <p id="ExportPageText">Unrefined, unbleached oil extracted directly from dried copra, ideal for industrial use.</p>
+	   </div>
+	  </div>
+	  <div class="col-sm-4">
+	   <div class="import_ii text-center clearfix" id="ExportsFrame">
+	     <img src="img/7.png" class="iw" alt="abc" style="height: 275px;width:100%;">
+		 <h4><a class="c_text" href="#">Sed Cursus </a></h4>
+		 <p id="ExportPageText">Sed cursus ante dapibus diam Sed nisi Nulla quis sem at nibh elementum imperdiet.</p>
+	   </div>
+	  </div>
+	  <div class="col-sm-4">
+	   <div class="import_ii text-center clearfix" id="ExportsFrame">
+	     <img src="img/8.png" class="iw" alt="abc" style="height: 275px;width:100%;">
+		 <h4><a class="c_text" href="#">Nulla Quis</a></h4>
+		 <p id="ExportPageText">Sed cursus ante dapibus diam Sed nisi Nulla quis sem at nibh elementum imperdiet.</p>
+	   </div>
+	  </div>
+	 </div>
+	 <div class="import_i clearfix">
+	  <div class="col-sm-4">
+	   <div class="import_ii text-center clearfix" id="ExportsFrame">
+	     <img src="img/9.png" class="iw" alt="abc" style="height: 275px;width:100%;">
+		 <h4><a class="c_text" href="#">Lorem Ipsum</a></h4>
+		 <p id="ExportPageText">Sed cursus ante dapibus diam Sed nisi Nulla quis sem at nibh elementum imperdiet.</p>
+	   </div>
+	  </div>
+	  <div class="col-sm-4">
+	   <div class="import_ii text-center clearfix" id="ExportsFrame">
+	     <img src="img/10.png" class="iw" alt="abc" style="height: 275px;width:100%;">
+		 <h4><a class="c_text" href="#">Sed Cursus </a></h4>
+		 <p id="ExportPageText">Sed cursus ante dapibus diam Sed nisi Nulla quis sem at nibh elementum imperdiet.</p>
+	   </div>
+	  </div>
+	  <div class="col-sm-4">
+	   <div class="import_ii text-center clearfix" id="ExportsFrame">
+	     <img src="img/11.png" class="iw" alt="abc" style="height: 275px;width:100%;">
+		 <h4><a class="c_text" href="#">Nulla Quis</a></h4>
+		 <p id="ExportPageText">Sed cursus ante dapibus diam Sed nisi Nulla quis sem at nibh elementum imperdiet.</p>
+	   </div>
+	  </div>
+	 </div>
+	 <div class="import_i1 text-center clearfix">
+	  <ul>
+	   <li><a href="#"><i class="fa fa-long-arrow-left"></i></a></li>
+	   <li><a class="act_tab" href="#">1</a></li>
+	   <li><a href="#">2</a></li>
+	   <li><a href="#">3</a></li>
+	   <li><a href="#"><i class="fa fa-long-arrow-right"></i></a></li>
+	  </ul>
+	 </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="footer" class="clearfix">
+ <div class="container">
+  <div class="row">
+   <div class="footer_1 clearfix">
+    <div class="col-sm-4">
+	 <div class="footer_1i clearfix">
+	  <h4 class="mgt">Emergency Contact</h4>
+	  <div class="clearfix footer_1ii">
+	   <div class="col-sm-1 space_all">
+	    <span><i class="fa fa-phone"></i></span>
+	   </div>
+	   <div class="col-sm-11 space_all">
+	     <h6 class="mgt">+91 9502888090</h6>
+	   </div>
+	  </div>
+	 </div>
+	</div>
+	<div class="col-sm-4">
+	 <div class="footer_1i clearfix">
+	  <h4 class="mgt">Location</h4>
+	  <div class="clearfix footer_1ii">
+	   <div class="col-sm-1 space_all">
+	    <span><i class="fa fa-map-marker"></i></span>
+	   </div>
+	   <div class="col-sm-11 space_all">
+	     <h6 class="mgt"> 4-316, Main road, near bus stand, kolamuru</h6>
+		 <h6 class="mgt"> 534199, West godavari, Andhra Pradesh</h6>
+	   </div>
+	  </div>
+	 </div>
+	</div>
+	<div class="col-sm-4">
+	 <div class="footer_1i clearfix">
+	  <h4 class="mgt">Emergency Contact</h4>
+	  <div class="clearfix footer_1ii">
+	   <div class="col-sm-1 space_all">
+	    <span><i class="fa fa-envelope"></i></span>
+	   </div>
+	   <div class="col-sm-11 space_all">
+	     <h6 class="mgt">info@gmail.com</h6>
+	   </div>
+	  </div>
+	 </div>
+	</div>
+   </div>
+  </div>
+  <footer style="background-color: #f1c756; color: #94a3b8; font-family: 'Segoe UI', Arial, sans-serif; padding: 40px 20px; font-size: 14px; border-top: 2px solid #1e293b;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px;">
+    
+    <!-- Brand & Copyright -->
+    <div>
+      <h3 style="color: #000000; margin: 0 0 6px 0; font-size: 16px; font-weight: 600;">
+        Global Exports
+      </h3>
+      <p style="margin: 0; color: #64748b; font-size: 13px;">
+        &copy; 2026 Global Exports Ltd. All rights reserved.
+      </p>
+    </div>
+
+    <!-- Navigation Links -->
+    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+      <a href="#" style="color: #000000; text-decoration: none; font-weight: 500; font-size: 14px;">
+        Privacy Policy
+      </a>
+      <a href="#" style="color: #000000; text-decoration: none; font-weight: 500; font-size: 14px;">
+        Terms of Service
+      </a>
+      <a href="#" style="color: #000000; text-decoration: none; font-weight: 500; font-size: 14px;">
+        Quality Standards
+      </a>
+      <a href="#" style="color: #000000; text-decoration: none; font-weight: 500; font-size: 14px;">
+        Contact Us
+      </a>
+    </div>
+
+  </div>
+</footer>
+ </div>
+</section>
+
+<section id="footer_bottom">
+</section>
+
+<div id="toTop" class="btn btn-info" style="display: block; background:#000; color:#fff; border:none;"><span class="fa fa-chevron-up"></span></div>
+
+
+
+
+</body>
+ 
+</html>

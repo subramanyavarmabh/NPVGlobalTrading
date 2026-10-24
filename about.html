@@ -19,19 +19,9 @@
  <div class="container">
   <div class="row">
    <div class="top_i clearfix">
-    <div class="col-sm-2">
-	 <div class="top_i1 clearfix">
-	     <select class=" form-control">
-			<option value="Country"> Language </option>
-			<option value="India"> English </option>
-			<option value="United states"> Spanish </option>
-			<option value="Afghanisthan"> Greek </option>
-		 </select>
-	 </div> 
-	</div>
 	<div class="col-sm-2">
 	 <div class="top_i1 clearfix">
-	    <h5><i class="fa fa-phone"></i> 012345689</h5>
+	    <h5><i class="fa fa-phone"></i> +91 9502888090</h5>
 	 </div> 
 	</div>
 	<div class="col-sm-2">
@@ -41,7 +31,7 @@
 	</div>
 	<div class="col-sm-6">
 	 <div class="top_i2 clearfix">
-	    <h5><i class="fa fa-lock"></i> <a href="#">Log In</a> OR <a href="#">Register</a></h5>
+	    <h5 style="text-align: right;"><i class="fa fa-lock"></i> <a href="#">Log In</a> OR <a href="#">Register</a></h5>
 	 </div> 
 	</div>
    </div>
@@ -50,28 +40,40 @@
 </section>
 
 <section id="header" class="clearfix">
+	
+	<!-- 
+	<p>
+			<img src="img/logo.png" alt="Logo" width="300" height="100" />
+		</p>
 	<nav class="navbar">
-        <div class="container">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header page-scroll">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand" href="index.html"><i class="fa fa-copyright"></i> SELLER</a>
+		
+      <div class="container">
+             Brand and toggle get grouped for better mobile display 
+            <div class="navbar-header page-scroll">            
+                <a class="navbar-brand" href="index.html"></a>
             </div>
-
+			--> 
             <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-                <ul class="nav navbar-nav navbar-right">
+          <!--  <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1"> 
+				
+                <ul class="nav navbar-nav navbar-right"> -->
+					<ul class="nav navbar-nav">
+				<li>
+					<img src="img/logo.png" style="display: block; margin: 0;height:100px;width:350px;float: left;" >
+				</li>
+				    <li>
+                        <a class="tag_m" href="index.html"></a>
+                    </li>
+					<li>
+                        <a class="tag_m" href="index.html"></a>
+                    </li>
+					
                     <li>
                         <a class="tag_m" href="index.html">Home</a>
                     </li>
                      
                     <li>
-                        <a class="tag_m active_tab" href="about.html">About Us</a>
+                        <a class="tag_m" href="about.html">About Us</a>
                     </li>
 					
 					<li>
@@ -85,54 +87,31 @@
 					
 					<li class="dropdown">
                      <a href="#" class="dropdown-toggle tag_m" data-toggle="dropdown">Product <b class="caret"></b></a>
-                     <ul class="dropdown-menu drop_m">
-                        <li><a href="product.html">Product</a></li>
-                        <li><a href="product_detail.html">Product Detail</a></li>
+                     <ul class="dropdown-menu drop_m" class="drop_m1">
+                        <li><a href="product.html" style="color: #05748d;font-weight:bold;background-color: #f8f8f8;">Product</a></li>
+                        <li><a href="product_detail.html" style="color: #05748d;font-weight:bold;">Product Detail</a></li>
                        </ul>
                   </li>
 					
 					<li class="dropdown">
                      <a href="#" class="dropdown-toggle tag_m" data-toggle="dropdown">Blog <b class="caret"></b></a>
                      <ul class="dropdown-menu drop_m">
-                        <li><a href="blog.html">Blog</a></li>
-                        <li><a href="blog_detail.html">Blog Detail</a></li>
+                        <li><a href="blog.html" style="color: #05748d;font-weight:bold;">Blog</a></li>
+                        <li><a href="blog_detail.html" style="color: #05748d;font-weight:bold;">Blog Detail</a></li>
                        </ul>
                   </li>
-					
-					<li>
-                        <a class="tag_m" href="cart.html">Shopping Cart</a>
-                    </li>
-					
-					<li>
-                        <a class="tag_m" href="register.html">Register</a>
-                    </li>
-					
-					<li>
-                        <a class="tag_m" href="login.html">Log In</a>
-                    </li>
 					<li>
                         <a class="tag_m" href="contact.html">Contact</a>
                     </li>
-		
-					
-                </ul>
-				 
+                </ul>				 
             </div>
             <!-- /.navbar-collapse -->
         </div>
+	</img>
         <!-- /.container-fluid -->
     </nav>
 </section>
 
-<section id="center" class="center_about">
-  <div class="container">
-   <div class="row">
-    <div class="center_about_1 text-center clearfix">
-	  <h2 class="mgt">ABOUT US</h2>
-	</div>
-   </div>
-  </div>
-</section>
 
 <section id="about_page">
  <div class="container">
@@ -149,8 +128,7 @@
 	  <div class="input-group">
 			<input type="text" class="form-control" placeholder="Keywords">
 			<span class="input-group-btn">
-			 <button class="btn btn-primary" type="button">
-																SEARCH</button>
+			 <button class="btn btn-primary" type="button">SEARCH</button>
 			</span>
 		  </div>
 	 </div>
@@ -171,24 +149,27 @@
 	<div class="col-sm-10 space_right">
 		 <div class="tab-content clearfix">
 				  <div id="tab_1" class="tab-pane fade clearfix active in about_page_1r">
-						  <img src="img/26.jpg" class="iw mgt" alt="abc">
-						  <h4>Vestibulum lacinia arcu eget nulla  aptent taciti sociosqu ad litora torquent per conubia nostra </h4>
-						  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio.Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitursodales ligula in libero.Sed dignissim lacinia nunc.</p>
+						  <img src="img/26.png" class="iw mgt" alt="abc" style="border-bottom: 2px solid #05748d; padding-bottom: 10px;">
+						  <h4 style="padding-top: 10px;padding-bottom: 10px;">WHAT I DO</h4>
+						  <p>We specialize in exporting high-quality agricultural products from India to international markets.</p>
+						  <p>We carefully source, process, and package products to meet global quality and customer requirements.</p>
+						  <p>Our reliable export and logistics network helps us deliver orders safely and efficiently to buyers worldwide.</p>
 				  </div>
 				  <div id="tab_2" class="tab-pane fade clearfix about_page_1r">
-						  <img src="img/27.jpg" class="iw mgt" alt="abc">
-						  <h4>Vestibulum lacinia arcu eget nulla  aptent taciti sociosqu ad litora torquent per conubia nostra </h4>
-						  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio.Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitursodales ligula in libero.Sed dignissim lacinia nunc.</p>
+						  <img src="img/27.png" class="iw mgt" alt="abc" style="border-bottom: 2px solid #05748d; padding-bottom: 10px;">
+						  <h4 style="padding-top: 10px;padding-bottom: 10px;">MY MISSION</h4>
+						  <p>Our mission is to bridge global markets by delivering high-quality products with reliability, compliance, and unmatched efficiency.</p>
+						  <p>We are dedicated to empowering businesses worldwide through seamless trade solutions, transparent processes, and long-term international partnerships.</p>
 				  </div>
 				  <div id="tab_3" class="tab-pane fade clearfix about_page_1r">
-						  <img src="img/28.jpg" class="iw mgt" alt="abc">
-						  <h4>Vestibulum lacinia arcu eget nulla  aptent taciti sociosqu ad litora torquent per conubia nostra </h4>
-						  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio.Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitursodales ligula in libero.Sed dignissim lacinia nunc.</p>
+						  <img src="img/28.png" class="iw mgt" alt="abc" style="border-bottom: 2px solid #05748d; padding-bottom: 10px;">
+						  <h4 style="padding-top: 10px;padding-bottom: 10px;">MY VISION</h4>
+						  <p>Our vision is to be a leading player in the global agricultural export market, known for our commitment to quality, sustainability, and innovation.</p>
 				  </div>
 				  <div id="tab_4" class="tab-pane fade clearfix about_page_1r">
-						  <img src="img/29.jpg" class="iw mgt" alt="abc">
-						  <h4>Vestibulum lacinia arcu eget nulla  aptent taciti sociosqu ad litora torquent per conubia nostra </h4>
-						  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio.Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitursodales ligula in libero.Sed dignissim lacinia nunc.</p>
+						  <img src="img/29.png" class="iw mgt" alt="abc" style="border-bottom: 2px solid #05748d; padding-bottom: 10px;">
+						  <h4 style="padding-top: 10px;padding-bottom: 10px;">MY GOAL</h4>
+						  <p>Our goal is to expand our global presence and strengthen our position as a trusted partner in the agricultural export industry.</p>
 				  </div>
 		 </div>
 	</div>
@@ -212,7 +193,7 @@
 		 <div class="col-sm-12 space_all time_col_1">
 		  <div class="col-sm-10 about_h1ll">
 		     <h4 class="bold mgt">IMPORT</h4>
-			 <p>Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitursodales ligula in libero.Sed dignissim lacinia nunc.</p>
+			 <p>Our mission is to source and import superior agricultural commodities—including grains, spices, and fresh produce—from certified farms worldwide</p>
 		  </div>
 		  <div class="col-sm-2 about_h1lr">
 		   <span><i class="fa fa-share-square-o"></i></span>
@@ -227,7 +208,7 @@
 		  </div>
 		  <div class="col-sm-10 about_h1ll">
 		     <h4 class="bold mgt">BUY</h4>
-			 <p>Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitursodales ligula in libero.Sed dignissim lacinia nunc.</p>
+			 <p>In the near future, we plan to make our full product line available online for a seamless customer experience</p>
 		  </div>
 		 </div>
 
@@ -238,7 +219,7 @@
 		 <div class="col-sm-12 space_all time_col">
 		  <div class="col-sm-10 about_h1ll">
 		     <h4 class="bold mgt">EXPORT</h4>
-			 <p>Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitursodales ligula in libero.Sed dignissim lacinia nunc.</p>
+			 <p>Bridging global demand with top-tier agro products delivered at peak freshness</p>
 		  </div>
 		  <div class="col-sm-2 about_h1lr">
 		   <span><i class="fa fa-ship"></i></span>
@@ -253,7 +234,7 @@
 		  </div>
 		  <div class="col-sm-10 about_h1ll">
 		     <h4 class="bold mgt">SALES</h4>
-			 <p>Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitursodales ligula in libero.Sed dignissim lacinia nunc.</p>
+			 <p>As a new player in the market, we are eager to connect with clients and deliver top-grade products tailored to your needs</p>
 		  </div>
 		 </div>
 
@@ -264,7 +245,7 @@
  </div>
 </section>
 
-<section id="footer">
+<section id="footer" class="clearfix">
  <div class="container">
   <div class="row">
    <div class="footer_1 clearfix">
@@ -276,8 +257,7 @@
 	    <span><i class="fa fa-phone"></i></span>
 	   </div>
 	   <div class="col-sm-11 space_all">
-	     <h6 class="mgt">+91(1234)5678</h6>
-		 <h6 class="mgt">+91(1234)5678</h6>
+	     <h6 class="mgt">+91 9502888090</h6>
 	   </div>
 	  </div>
 	 </div>
@@ -290,8 +270,8 @@
 	    <span><i class="fa fa-map-marker"></i></span>
 	   </div>
 	   <div class="col-sm-11 space_all">
-	     <h6 class="mgt"> 40, 27th Street, Elementum Imperdiet, DB </h6>
-		 <h6 class="mgt"> 05231, United Kingdom</h6>
+	     <h6 class="mgt"> 4-316, Main road, near bus stand, kolamuru</h6>
+		 <h6 class="mgt"> 534199, West godavari, Andhra Pradesh</h6>
 	   </div>
 	  </div>
 	 </div>
@@ -305,90 +285,47 @@
 	   </div>
 	   <div class="col-sm-11 space_all">
 	     <h6 class="mgt">info@gmail.com</h6>
-		 <h6 class="mgt">info@gmail.com</h6>
 	   </div>
 	  </div>
 	 </div>
 	</div>
    </div>
-   <div class="footer_2 clearfix">
-    <div class="col-sm-3">
-	 <div class="footer_2i clearfix">
-	   <a class="navbar-brand" href="index.html"><i class="fa fa-copyright"></i> SELLER</a>
-	   <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio.Praesent libero. Sed cursus ante dapibus diam.</p>
-	   <ul class="social-network social-circle">
-                        <li><a href="#" class="icoRss" title="Rss"><i class="fa fa-rss"></i></a></li>
-                        <li><a href="#" class="icoFacebook" title="Facebook"><i class="fa fa-facebook"></i></a></li>
-                        <li><a href="#" class="icoTwitter" title="Twitter"><i class="fa fa-twitter"></i></a></li>
-                        <li><a href="#" class="icoGoogle" title="Google +"><i class="fa fa-google-plus"></i></a></li>
-                        <li><a href="#" class="icoLinkedin" title="Linkedin"><i class="fa fa-linkedin"></i></a></li>
-       </ul>
-	 </div>
-	</div>
-	<div class="col-sm-3">
-	 <div class="footer_2i1 clearfix">
-	   <h4 class="mgt">QUICK LINK</h4>
-	   <hr>
-	   <ul>
-	    <li><a href="#"><i class="fa fa-arrow-right"></i> Home</a></li>
-		<li><a href="#"><i class="fa fa-arrow-right"></i> About Us</a></li>
-		<li><a href="#"><i class="fa fa-arrow-right"></i> Services</a></li>
-		<li><a href="#"><i class="fa fa-arrow-right"></i> Testimonials</a></li>
-	   </ul>
-	 </div>
-	</div>
-	<div class="col-sm-3">
-	 <div class="footer_2i1 clearfix">
-	   <h4 class="mgt">SUBSCRIPTION</h4>
-	   <hr>
-	   <p>Praesent libero Sed cursus ante dapibus diam.</p>
-	   <input class="form-control" placeholder="Email" type="text">
-	   <h5><a class="button_2" href="#"><span>SUBSCRIBE</span> <i class="fa fa-chevron-right"></i></a></h5>
-	 </div>
-	</div>
-	<div class="col-sm-3">
-	 <div class="footer_2i1 clearfix">
-	   <h4 class="mgt">INSTAGRAM</h4>
-	   <hr>
-	   <div class="footer_2i1i clearfix">
-	    <div class="col-sm-4 space_left">
-		 <img src="img/20.jpg" alt="abc" class="iw">
-		</div>
-		<div class="col-sm-4 space_left">
-		 <img src="img/21.jpg" alt="abc" class="iw">
-		</div>
-		<div class="col-sm-4 space_left">
-		 <img src="img/22.jpg" alt="abc" class="iw">
-		</div>
-	   </div>
-	   <div class="footer_2i1i clearfix">
-	    <div class="col-sm-4 space_left">
-		 <img src="img/23.jpg" alt="abc" class="iw">
-		</div>
-		<div class="col-sm-4 space_left">
-		 <img src="img/24.jpg" alt="abc" class="iw">
-		</div>
-		<div class="col-sm-4 space_left">
-		 <img src="img/25.jpg" alt="abc" class="iw">
-		</div>
-	   </div>
-	 </div>
-	</div>
-   </div>
   </div>
+  <footer style="background-color: #f1c756; color: #94a3b8; font-family: 'Segoe UI', Arial, sans-serif; padding: 40px 20px; font-size: 14px; border-top: 2px solid #1e293b;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px;">
+    
+    <!-- Brand & Copyright -->
+    <div>
+      <h3 style="color: #000000; margin: 0 0 6px 0; font-size: 16px; font-weight: 600;">
+        Global Exports
+      </h3>
+      <p style="margin: 0; color: #64748b; font-size: 13px;">
+        &copy; 2026 Global Exports Ltd. All rights reserved.
+      </p>
+    </div>
+
+    <!-- Navigation Links -->
+    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+      <a href="#" style="color: #000000; text-decoration: none; font-weight: 500; font-size: 14px;">
+        Privacy Policy
+      </a>
+      <a href="#" style="color: #000000; text-decoration: none; font-weight: 500; font-size: 14px;">
+        Terms of Service
+      </a>
+      <a href="#" style="color: #000000; text-decoration: none; font-weight: 500; font-size: 14px;">
+        Quality Standards
+      </a>
+      <a href="#" style="color: #000000; text-decoration: none; font-weight: 500; font-size: 14px;">
+        Contact Us
+      </a>
+    </div>
+
+  </div>
+</footer>
  </div>
 </section>
 
 <section id="footer_bottom">
-<div class="container">
- <div class="row">
-  <div class="col-sm-12">
-   <div class="footer_bottom_1 text-center">
-     <p class="mgt"> © 2013 Your Website Name. All Rights Reserved | Design by <a href="http://www.templateonweb.com">TemplateOnWeb</a></p>
-   </div>
-  </div>
- </div>
-</div>
 </section>
 
 <div id="toTop" class="btn btn-info" style="display: block; background:#000; color:#fff; border:none;"><span class="fa fa-chevron-up"></span></div>

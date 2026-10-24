@@ -6,60 +6,68 @@ Author URI: http://templateonweb.com/
 Licence: <a href="http://www.templateonweb.com/terms.php?v=content&contentid=152">Website Template Licence</a>
 */
 body{
-font-family: 'Righteous', cursive;
+font-family: Iowan Old Style, Apple Garamond, Georgia, Cambria, "Times New Roman", Times, serif;
+background:#ffffff;
+margin: 0;
+padding: 0;
    }
 h1,h2,h3,h4,h5,h6{
 padding:0;
 margin:0;
 color:#000;
 }
+
+#ExportsFrame{
+  border:3px solid #05748d;
+  }
 a{
- color: #000;
+ color: #05748d;
  }
 a:hover{
 text-decoration:none;
-color:#000;
+color:#05748d;
 }
 ul{
 padding:0;
 margin:0;
 list-style:none;
-margin-top:10px;
+margin-top:none;
+
 }
 li{
   font-size:16px;
-   color: #000;
+   color: #05748d;
   }
 p{
 padding:0;
 margin:0;
 font-size:16px;
-margin-top:10px;
+margin-top:none;
 color: #000;
 }
 h1{
 font-size:42px;
-margin-top:10px;
+margin-top:none;
 }
 h2{
 font-size:36px;
-margin-top:10px;
+margin-top:none;
 }
 h3{
 font-size:28px;
-margin-top:10px;
+margin-top:none;
 }
 h4{
 font-size:20px;
-margin-top:10px;
+margin-top:none;
 }
 h5{
 font-size:16px;
-margin-top:10px;
+margin-top:none;
 }
 h6{
 font-size:14px;
-margin-top:10px;
+margin-top:none;
 }
 .space_left{
 padding-left:0; 
@@ -75,23 +83,25 @@ margin:0;
 } 
 .iw{
    width:100%;
+   height: 275px;
+   
    }
 .button{
 border:1px solid #f1d68f;
 text-align:center; 
 display:inline-block;
 color:#f1d68f;
-margin-top:10px;
+margin-top:none;
   }
 .button i{
   background:#f1d68f;
   display:inline-block;
-  padding:12px 15px;
+  padding:0px 0px;
   color:#000;
   }
 .button span{
-padding-left:10px;
-padding-right:10px;
+padding-left:0px;
+padding-right:0px;
   }
 .button:hover{
 background:#000;
@@ -158,91 +168,101 @@ img{
  color:#000; 
   }
 .navbar {
- min-height:auto; 
- margin-bottom:0;
- border:none;
-}
+ /***min-height:auto; **/
+ margin: 0px 20px 20px 20px;
+ font-weight: bold;
+  }
+
 .mga{
  margin-left:auto;
  margin-right:auto;
  }
 .c_text{
   color:#f3b204;
+  border-bottom: 2px solid #6fbd50;
+ 
+  }
+
+  #ExportPageText{
+  padding-top: 7px !important;
+  
   }
 /*********************top****************/
 #top{
- background:#000; 
-  }
-.top_i1 .form-control{
-  background:none;
-  border-radius:0;
-  color:#999;
-  border:none;
-  border-color:#666;
-  height:50px;
-  border-left:1px solid #666;
-  font-size:16px;
+ background:#05748d; 
+ border-right:24px solid #f3f2ef;
+ border-left:24px solid #f3f2ef;
+ padding-top:17px;
+ 
   }
 .top_i1 h5{
-  color:#ccc;
-  margin-top:0;
-  border-left:1px solid #666;
-  height:50px;
-  text-align:center;
-  padding-top:17px;
+  color:#f7f0f0;
+  margin-top:none;
+  border-left:0px solid #fafafa;
+  height:20px;
+  text-align:right;
+  border-color:#000000;
+  border-width: 2px;
   }
 .top_i1 h5 i{
-  color:#fff;
-  margin-right:5px;
+  color:#ffffff;
   }
 .top_i1 h5 a{
-  color:#ccc;
+  color:#fefbfb;
   }
 .top_i2 h5{
-  color:#fff;
-  margin-top:0;
-  height:50px;
-  padding-top:17px;
+  color:#ffffff;
+  width: 750px;
+  height:35px;
   text-align:right;
+  font-weight:bold;
   }
 .top_i2 h5 a{
-  color:#ccc;
+  color:#000000;
+  
   }
 .top_i2 h5 i{
-  color:#fff;
-  margin-right:5px;
+  color:#05748d;
+  
   }
 /*********************top_end****************/
 
 /*********************header****************/
 #header{
-  background:#f1d68f;
+  background:#ffffff;
+  height:100px;
+  border-right:24px solid #ffffff;
+  border-left:24px solid #ffffff;
   }
-.navbar-brand{
-font-size:40px;
-padding:0;
-padding-top:7px;
-color:#000!important;
+/***.navbar-brand{
+font-size:50px;
+color:#eaeced!important;
 font-weight:bold;
   }
 .navbar-brand i{
- vertical-align:middle; 
+  
+ vertical-align:top; 
  color:#fff;
   }
 .active_tab{
+ Padding-bottom:none;
  background:#fff; 
-  }
+ 
+  }**/
 .tag_m{
- color:#000!important; 
+font-size:25px;
+ color:#05748d!important; 
+border-top:20px solid #ffffff;
   }
-.tag_m:hover{
+.tag_m:hover {
+border-bottom:3px solid #f1d68f!important;
  background:#fff!important; 
   }
 .tag_m:focus{
  background:#fff!important; 
   }
 .drop_m{
- min-width:250px; 
+ min-width:100px;
   }
 /*********************header_end****************/
 

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Image Slider</title>
+    <link rel="stylesheet" href="../scss/slideshowcss01.css">
+</head>
+
+<body>
+
+    <div class="slider">        <div class="slides">
+            <img src="..\img\1.png" alt="Mountain">
+            <img src="..\img\2.png" alt="Nature">
+            <img src="..\img\3.png" alt="Forest">
+            <img src="..\img\4.png" alt="River">
+        </div>
+
+        <button class="prev" onclick="prevSlide()">&#10094;</button>
+        <button class="next" onclick="nextSlide()">&#10095;</button>
+
+        <div class="dots"></div>
+    </div>
+
+    <iframe
+        src="../ZoomImgSlideshow/zoomImgSlideshow.html"
+        class="my-frame"
+        title="About page">
+
+    </iframe>
+    <script src="../js/slide.js"></script>
+</body>
+</html>
