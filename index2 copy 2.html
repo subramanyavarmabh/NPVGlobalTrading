@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NPV Global Trading | All Coconuts & Rice Exporter</title>
+<meta name="description" content="NPV Global Trading - All Types of Coconuts & Rice exporter from Bhimavaram, India. GSTIN 37DBWPM9233B1Z8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#0B1D2A; --teal:#0E7C6B; --teal2:#00D4A6; --gold:#FFC93C; --cream:#F7F3EC; --sand:#EDE6D6; --line:#D9D0BE; --muted:#5A6B74; --green:#1A8A2A; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
+  h1,h2,h3{font-family:Fraunces,serif;line-height:1.05;letter-spacing:-0.02em}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  .gst-bar{background:var(--green);color:#fff;text-align:center;padding:8px;font-size:13px;font-weight:700}
+  nav{position:sticky;top:12px;margin:12px auto;max-width:1180px;background:rgba(255,255,255,.75);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.8);border-radius:999px;box-shadow:0 10px 40px rgba(0,0,0,.08);z-index:100}
+  .nav-in{display:flex;justify-content:space-between;align-items:center;height:62px;padding:0 22px}
+  .logo{font-family:Fraunces,serif;font-weight:700;font-size:22px} .logo span{color:var(--teal)} .logo small{display:block;font-family:Inter,sans-serif;font-size:9px;letter-spacing:.18em;color:var(--muted);font-weight:700}
+  .nav-links{display:flex;gap:26px;font-size:14px;font-weight:500} .nav-links a{color:var(--ink);text-decoration:none}
+  .btn{background:linear-gradient(135deg,var(--teal),#00A88A);color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;display:inline-block;border:none;cursor:pointer;box-shadow:0 8px 24px rgba(14,124,107,.35);transition:.3s}
+  .btn:hover{transform:translateY(-2px) scale(1.03)}
+  .btn-outline{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--ink);box-shadow:none}
+  .marquee{background:var(--ink);color:#fff;overflow:hidden;padding:12px 0;transform:rotate(-1deg) scale(1.02);margin:10px 0}
+  .marquee-track{display:flex;gap:40px;white-space:nowrap;animation:scroll 18s linear infinite;font-weight:800;letter-spacing:.12em;font-size:14px}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .hero{padding:56px 0 40px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-bottom:16px}
+  .hero h1{font-size:62px;margin-bottom:20px} .hero h1 em{color:var(--teal);font-style:normal;background:linear-gradient(90deg,#0E7C6B,#00D4A6);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .hero p{font-size:18px;color:var(--muted);margin-bottom:24px;max-width:540px}
+  .hero-card{background:linear-gradient(160deg,#0B1D2A,#0E3A32);color:#fff;border-radius:28px;padding:28px;position:relative;animation:float 5s ease-in-out infinite;box-shadow:0 30px 60px rgba(11,29,42,.35)}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .hero-card h3{font-size:28px;margin-bottom:10px} .hero-card p{color:#CBD8DC;font-size:15px}
+  .tag{display:inline-block;background:rgba(255,255,255,.15);color:#fff;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:700;margin:4px 4px 0 0;border:1px solid rgba(255,255,255,.25)}
+  .glow-box{margin-top:22px;background:#fff;color:#0B1D2A;border-radius:16px;padding:16px;font-size:14px}
+  .hero-stats{display:flex;gap:24px;margin-top:28px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+  .hero-stats b{font-size:26px;font-family:Fraunces,serif;display:block} .hero-stats span{font-size:13px;color:var(--muted)}
+  section{padding:56px 0} .sec-head{max-width:680px;margin-bottom:32px} .sec-head h2{font-size:44px;margin-bottom:12px} .sec-head p{color:var(--muted);font-size:17px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;perspective:1200px}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;perspective:1200px}
+  .tilt-card{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .15s ease, box-shadow .3s;transform-style:preserve-3d;cursor:pointer;position:relative}
+  .tilt-card:hover{box-shadow:0 30px 50px rgba(0,0,0,.18)}
+  .tilt-card img{width:100%;height:200px;object-fit:cover;transform:translateZ(20px)}
+  .tilt-inner{padding:24px;transform:translateZ(30px)}
+  .tilt-card h3{font-size:24px;margin:10px 0 8px} .tilt-card p{color:var(--muted);font-size:15px}
+  .pill{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+  .price{margin-top:16px;padding-top:16px;border-top:1px dashed var(--line);font-size:14px}
+  .price small{font-size:11px;color:var(--muted);display:block}
+  .view{color:var(--teal);font-weight:700;font-size:13px;margin-top:10px;display:block}
+  .badge3d{position:absolute;top:14px;right:14px;background:var(--gold);color:#000;font-weight:800;font-size:12px;padding:6px 10px;border-radius:999px;transform:translateZ(50px) rotate(4deg)}
+  .reveal{opacity:0;transform:translateY(40px);transition:all .8s} .reveal.visible{opacity:1;transform:translateY(0)}
+  .process{background:linear-gradient(135deg,#0B1D2A,#0E3A32);color:#fff;border-radius:28px;padding:40px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+  .step{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:20px} .step:hover{transform:translateY(-6px)}
+  .step b{font-size:28px;color:#7ED6C6;font-family:Fraunces,serif}
+  .quote{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:var(--sand);border-radius:28px;padding:36px}
+  input,select,textarea{width:100%;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:15px;margin-bottom:12px}
+  footer{padding:32px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.65);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;z-index:300;padding:16px}
+  .modal.open{display:flex}
+  .modal-box{background:#fff;width:100%;max-width:720px;border-radius:24px;overflow:hidden;max-height:90vh;overflow-y:auto;animation:pop .35s}
+  @keyframes pop{from{transform:scale(.9);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal-box img{width:100%;height:280px;object-fit:cover}
+  .modal-body{padding:26px} .modal-body h2{font-size:30px;margin-bottom:8px}
+  .spec-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px} .spec-table td{padding:11px 12px;border-bottom:1px solid #eee} .spec-table td:first-child{font-weight:700;color:var(--muted);width:35%}
+  .close{position:absolute;top:14px;right:14px;background:#fff;border:none;width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer;z-index:5} .modal-wrap{position:relative;width:100%;max-width:720px}
+  .buy-box{background:linear-gradient(135deg,#0B1D2A,#0E3A32);color:#fff;border-radius:28px;padding:36px}
+  .buy3d-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;perspective:1200px}
+  .buy3d-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:12px;border-radius:18px;text-align:center;transition:.18s;transform-style:preserve-3d;cursor:pointer;position:relative;overflow:hidden}
+  .buy3d-card:hover{box-shadow:0 20px 40px rgba(0,0,0,.35);background:rgba(255,255,255,.18)}
+  .buy3d-card img{width:100%;height:110px;object-fit:cover;border-radius:12px;transform:translateZ(30px)}
+  .buy3d-card b{font-size:14px;display:block;margin-top:10px;color:#fff}
+  .buy3d-card p{font-size:12px;opacity:.85;color:#E0EDEA}
+  .buy3d-badge{position:absolute;top:8px;right:8px;background:#FFC93C;color:#000;font-size:10px;font-weight:800;padding:4px 8px;border-radius:999px;transform:translateZ(50px) rotate(4deg)}
+  @keyframes buyPop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+  .nav-arrow{position:absolute;top:50%;transform:translateY(-50%);background:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:22px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.3);z-index:5}
+  @media(max-width:820px){ .hero,.grid3,.grid4,.quote,.steps{grid-template-columns:1fr} .hero h1{font-size:42px} .nav-links{display:none} .buy3d-grid{grid-template-columns:repeat(2,1fr)} }
+</style>
+</head>
+<body>
+<div class="gst-bar">GSTIN : 37DBWPM9233B1Z8&nbsp;|&nbsp; Import • Export • Trading &nbsp;|&nbsp;  West Godavari, Andhra Pradesh, INDIA, AP - 534199, </div>
+<nav><div class="wrap nav-in"><div class="logo">NPV <span>Global Trading</span><small>KOLAMURU • ANDHRA PRADESH</small></div><div class="nav-links"><a href="#coconuts">Coconuts</a><a href="#rice">Rice</a><a href="#buy">We Buy</a><a href="#process">Process</a></div><a class="btn" href="#quote">Get Quote →</a></div></nav>
+<div class="marquee"><div class="marquee-track"><span>🥥 ALL TYPES OF COCONUTS • 🍚 BASMATI RICE • 🍚 IR-64 • 🌍 EXPORT TO UAE • EU • ASIA • </span><span>🥥 ALL TYPES OF COCONUTS • 🍚 BASMATI RICE • 🍚 IR-64 • 🌍 EXPORT TO UAE • EU • ASIA • </span></div></div>
+
+<header class="wrap hero">
+  <div>
+    <div class="eyebrow">★  Exporter From Andhra Pradesh</div>
+    <h1>Coconuts & Rice. <em>One Trusted Exporter.</em></h1>
+    <p>NPV Global Trading sources directly from farms in West Godavari — and ships fresh, certified coconuts & rice to Gulf, EU & Asia. Move your mouse on the cards — they move in 3D. Click any card — popup opens with full details.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#quote">Get Today's Price ✨</a><a class="btn btn-outline" href="https://wa.me/919502888090?text=Hi%20NPV%20Global%20Trading">WhatsApp 95028 88090</a></div>
+    <div class="hero-stats"><div><b>10 Products</b><span>6 Coconuts • 4 Rice</span></div><div><b>14+ Countries</b><span>UAE • EU • Asia</span></div><div><b>48 Hrs</b><span>Quote to Docs</span></div></div>
+  </div>
+  <div>
+    <div class="hero-card">
+      <div class="eyebrow" style="color:#7ED6C6">Live Prices • This Week • 3D</div>
+      <h3>Rice Basmati 1121 <br><small style="font-size:14px;font-family:Inter">Price Starts From</small><br> $950 / Pc FOB*</h3>
+      <p>Fresh Coconut — Starts From $0.55 / MT • Tender Coconut — Starts From $0.65 / Pc • Desiccated — Starts From $1,850 / MT</p>
+      <div style="margin-top:14px"><span class="tag">Tender Coconut</span><span class="tag">Basmati Rice</span><span class="tag">Semi-Husked</span></div>
+      <div class="glow-box"><b>Next Loading:</b> Vizag Port<br><b>Call / WhatsApp:</b> +91 95028 88090<br><span style="font-size:12px;color:#5A6B74">*Final price depends on Quality, Quantity & Season</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="rice" class="wrap" style="padding-top:0">
+  <div class="sec-head reveal"><div class="eyebrow">Rice • Hover For 3D Tilt • Click For Popup</div><h2>Basmati & Non-Basmati Rice</h2><p>Click any rice card — popup opens. <b>Price Starts From, not fixed price.</b></p></div>
+  <div class="grid4">
+    <div class="tilt-card reveal" onclick="openPopup('basmati1121')"><span class="badge3d">PREMIUM</span><img src="img\1121.png"><div class="tilt-inner"><div class="pill">🍚 Basmati 1121</div><h3>1121 Basmati - Premium</h3><p>Extra long grain, 8.3mm. Aged 1 year.</p><div class="price"><small>Price Starts From</small><b>$950 / MT*</b></div><span class="view">Click →</span></div></div>
+    <div class="tilt-card reveal" onclick="openPopup('basmati1509')"><span class="badge3d" style="background:#7ED6C6">VALUE</span><img src="img\1509.jpg"><div class="tilt-inner"><div class="pill">🍚 Basmati 1509</div><h3>1509 Basmati</h3><p>Good aroma, value price. Gulf favourite.</p><div class="price"><small>Price Starts From</small><b>$820 / MT*</b></div><span class="view">Click →</span></div></div>
+    <div class="tilt-card reveal" onclick="openPopup('ir64')"><span class="badge3d" style="background:#fff">BULK</span><img src="img\IR64.jpg"><div class="tilt-inner"><div class="pill">🍚 IR-64</div><h3>IR-64 Parboiled Rice</h3><p>For Africa & Gulf bulk buyers.</p><div class="price"><small>Price Starts From</small><b>$420 / MT*</b></div><span class="view">Click →</span></div></div>
+    <div class="tilt-card reveal" onclick="openPopup('sona')"><span class="badge3d">SOUTH</span><img src="img\sonarice.jpg"><div class="tilt-inner"><div class="pill">🍚 Sona Masoori</div><h3>Sona Masoori / Idly Rice</h3><p>South Indian premium, medium grain.</p><div class="price"><small>Price Starts From</small><b>$560 / MT*</b></div><span class="view">Click →</span></div></div>
+  </div>
+</section>
+
+<section id="coconuts" class="wrap">
+  <div class="sec-head reveal"><div class="eyebrow">All Types Of Coconuts • Hover For 3D Tilt • Click For Popup</div><h2>Complete Coconut Range</h2><p>Click any card — popup opens. <b>All prices are Starting Prices, not fixed.</b></p><p style="font-size:12px;color:#5A6B74;margin-top:6px">* Price Starts From — Final price depends on Quality, Quantity, Packing & Season. Get today's exact price on WhatsApp.</p></div>
+  <div class="grid3">
+    <div class="tilt-card reveal" onclick="openPopup('tender')"><span class="badge3d">GULF BEST</span><img src="img\tendercoconut.jpg"><div class="tilt-inner"><div class="pill">🥥 Tender Coconut</div><h3>Tender Green Coconut</h3><p>Fresh, sweet water, 600-900g. For drinking.</p><div class="price"><small>Price Starts From</small><b>$0.65 / Pc FOB*</b> • MOQ 1 Container</div><span class="view">Click For Full Details →</span></div></div>
+    <div class="tilt-card reveal" onclick="openPopup('semi')"><span class="badge3d" style="background:#7ED6C6">MOST EXPORTED</span><img src="img\semihusked.jpg"><div class="tilt-inner"><div class="pill">🥥 Semi-Husked</div><h3>Semi-Husked Coconut</h3><p>Partial husk removed, 800g-1.2kg. Gulf favourite.</p><div class="price"><small>Price Starts From</small><b>$0.55 / Pc FOB*</b> • MOQ 1 Container</div><span class="view">Click For Full Details →</span></div></div>
+    <div class="tilt-card reveal" onclick="openPopup('fully')"><span class="badge3d" style="background:#fff">LONG LIFE</span><img src="img\FullyHusked.jpg"><div class="tilt-inner"><div class="pill">🥥 Fully Husked</div><h3>Fully Husked Coconut</h3><p>Brown, hard shell, long shelf life. For processing.</p><div class="price"><small>Price Starts From</small><b>$0.48 / Pc FOB*</b> • MOQ 1 Container</div><span class="view">Click For Full Details →</span></div></div>
+    <div class="tilt-card reveal" onclick="openPopup('desiccated')"><span class="badge3d">BAKERY</span><img src="img\DesicitedCoconut.jpg"><div class="tilt-inner"><div class="pill">🥥 Desiccated</div><h3>Desiccated Coconut Powder</h3><p>High fat, fine cut, for bakery & sweets.</p><div class="price"><small>Price Starts From</small><b>$1,850 / MT FOB*</b> • MOQ 5 MT</div><span class="view">Click For Full Details →</span></div></div>
+    <div class="tilt-card reveal" onclick="openPopup('copra')"><span class="badge3d" style="background:#7ED6C6">OIL</span><img src="img\VerginOil.jpg"><div class="tilt-inner"><div class="pill">🥥 Oil</div><h3>Coconut Oil & Virgin Oil</h3><p>Cold-pressed, unrefined, 100% pure. For cooking, hair & skin. Export quality.</p><div class="price"><small>Price Starts From</small><b>$2,850 / MT* </b> • MOQ 1 MT</div><span class="view">Click For Full Details →</span></div></div>
+    <div class="tilt-card reveal" onclick="openPopup('water')"><span class="badge3d">NEW</span><img src="img\CocoPeat.jpg"><div class="tilt-inner"><div class="pill">🥥Shell</div><h3>CocoPeat & Shell</h3><p>CocoPeat, shell charcoal, coir pith.</p><div class="price"><small>Price Starts From</small><b>Custom Quote*</b> • MOQ 1 Container</div><span class="view">Click For Full Details →</span></div></div>
+  </div>
+</section>
+<break></break>
+<break></break>
+
+<!-- ===== 3D CERTIFICATES SECTION ===== -->
+<style>
+.cert-wrap{max-width:1200px;margin:0 auto;padding:20px 18px 40px}
+.cert-head{text-align:center;margin-bottom:22px}
+.cert-head h2{font-size:32px;line-height:1.1;margin:8px 0}
+.cert-head p{color:#5A6B74}
+.cert-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+@media(max-width:900px){.cert-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cert-grid{grid-template-columns:1fr}}
+
+/* 3D Card */
+.cert-card{
+  perspective:1000px;
+  cursor:pointer;
+}
+.cert-inner{
+  position:relative;
+  height:300px;
+  transform-style:preserve-3d;
+  transition:transform .7s cubic-bezier(.2,.8,.2,1);
+  border-radius:20px;
+}
+.cert-card:hover .cert-inner{
+  transform:rotateY(180deg) translateY(-6px) scale(1.02);
+}
+.cert-front,.cert-back{
+  position:absolute;inset:0;
+  backface-visibility:hidden;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 18px 35px rgba(0,0,0,.14);
+  border:1px solid #E6EDEF;
+  background:#fff;
+}
+.cert-back{
+  transform:rotateY(180deg);
+  background:linear-gradient(160deg,#0F3D3E,#14919B);
+  color:#fff;
+  padding:18px;
+  display:flex;flex-direction:column;justify-content:center;
+}
+.cert-front img{
+  width:100%;height:150px;object-fit:cover;
+}
+.cert-front-body{padding:14px}
+.cert-front-body h3{font-size:18px;margin:4px 0 4px}
+.cert-front-body p{font-size:13px;color:#5A6B74;line-height:1.4;margin:0}
+.cert-badge{
+  display:inline-block;font-size:11px;font-weight:800;letter-spacing:.5px;
+  padding:5px 10px;border-radius:100px;color:#fff;
+}
+.cert-no{
+  margin-top:12px;background:rgba(255,255,255,.15);
+  padding:10px 12px;border-radius:12px;font-size:13px;line-height:1.5
+}
+.cert-no b{color:#FFE9A8}
+.cert-btn{
+  margin-top:14px;background:#FFD93D;color:#111;
+  border:0;padding:10px;border-radius:100px;font-weight:800;cursor:pointer
+}
+.cert-tilt{transition:transform .2s}
+</style>
+
+<section id="certificates" class="cert-wrap">
+  <div class="cert-head">
+    <div style="display:inline-block;background:#E8F8F5;color:#0F766E;padding:6px 14px;border-radius:100px;font-size:12px;font-weight:800;letter-spacing:1px">✅ GOVT. VERIFIED • 100% LEGAL EXPORT</div>
+    <h2>Our Certificates & Licenses</h2>
+    <p>Hover card — it flips in 3D. Click card — full details popup opens.</p>
+  </div>
+
+  <div class="cert-grid">
+
+    <!-- 1. GST -->
+    <div class="cert-card" onclick="openCert('gst')">
+      <div class="cert-inner">
+        <div class="cert-front">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80">
+          <div class="cert-front-body">
+            <span class="cert-badge" style="background:#2563EB">GOVT OF INDIA</span>
+            <h3>GST Certificate</h3>
+            <p>Goods & Services Tax Registration. Legal seller in India.</p>
+            <p style="margin-top:10px;font-weight:800;color:#0F766E">View → Hover to Flip</p>
+          </div>
+        </div>
+        <div class="cert-back">
+          <div style="font-size:32px">🧾</div>
+          <h3 style="margin:8px 0 6px">GST Registered</h3>
+          <p style="font-size:13px;opacity:.9;line-height:1.5">We pay GST on every export. Tax invoice provided.</p>
+          <div class="cert-no">GSTIN:<br><b>37DBWPM9233B1Z8</b><br>State: Andhra Pradesh</div>
+          <button class="cert-btn">Click For Details →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. MSME -->
+    <div class="cert-card" onclick="openCert('msme')">
+      <div class="cert-inner">
+        <div class="cert-front">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80">
+          <div class="cert-front-body">
+            <span class="cert-badge" style="background:#059669">UDYAM</span>
+            <h3>MSME / Udyam</h3>
+            <p>Micro, Small & Medium Enterprises registered exporter.</p>
+            <p style="margin-top:10px;font-weight:800;color:#0F766E">View → Hover to Flip</p>
+          </div>
+        </div>
+        <div class="cert-back">
+          <div style="font-size:32px">🏢</div>
+          <h3 style="margin:8px 0 6px">MSME Certified</h3>
+          <p style="font-size:13px;opacity:.9;line-height:1.5">Govt. recognised small exporter. Trusted for bulk orders.</p>
+          <div class="cert-no">Udyam No:<br><b>UDYAM-AP-12-0127519</b><br>Type: Trading / Export</div>
+          <button class="cert-btn">Click For Details →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. IEC -->
+    <div class="cert-card" onclick="openCert('iec')">
+      <div class="cert-inner">
+        <div class="cert-front">
+          <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=800&q=80">
+          <div class="cert-front-body">
+            <span class="cert-badge" style="background:#DC2626">DGFT • MUST FOR EXPORT</span>
+            <h3>IEC Code</h3>
+            <p>Importer Exporter Code. Without this no export possible.</p>
+            <p style="margin-top:10px;font-weight:800;color:#0F766E">View → Hover to Flip</p>
+          </div>
+        </div>
+        <div class="cert-back">
+          <div style="font-size:32px">🌍</div>
+          <h3 style="margin:8px 0 6px">IEC - Export License</h3>
+          <p style="font-size:13px;opacity:.9;line-height:1.5">Issued by DGFT. We can export to any country legally.</p>
+          <div class="cert-no">IEC No:<br><b>DBWPM9233B</b><br>Issued By: DGFT, India</div>
+          <button class="cert-btn">Click For Details →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. FSSAI -->
+    <div class="cert-card" onclick="openCert('fssai')">
+      <div class="cert-inner">
+        <div class="cert-front">
+          <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800&q=80">
+          <div class="cert-front-body">
+            <span class="cert-badge" style="background:#EA580C">FOOD SAFETY</span>
+            <h3>FSSAI License</h3>
+            <p>Food Safety & Standards Authority of India.</p>
+            <p style="margin-top:10px;font-weight:800;color:#0F766E">View → Hover to Flip</p>
+          </div>
+        </div>
+        <div class="cert-back">
+          <div style="font-size:32px">🍚</div>
+          <h3 style="margin:8px 0 6px">FSSAI Food License</h3>
+          <p style="font-size:13px;opacity:.9;line-height:1.5">Our rice & coconut are food-safe, hygienic, lab-tested.</p>
+          <div class="cert-no">Lic No:<br><b>101XXXXXXX*</b><br>Valid: Food Trading</div>
+          <button class="cert-btn">Click For Details →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. APEDA -->
+    <div class="cert-card" onclick="openCert('apeda')">
+      <div class="cert-inner">
+        <div class="cert-front">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=800&q=80">
+          <div class="cert-front-body">
+            <span class="cert-badge" style="background:#7C3AED">AGRI EXPORT</span>
+            <h3>APEDA</h3>
+            <p>Agricultural & Processed Food Products Export Authority.</p>
+            <p style="margin-top:10px;font-weight:800;color:#0F766E">View → Hover to Flip</p>
+          </div>
+        </div>
+        <div class="cert-back">
+          <div style="font-size:32px">🌾</div>
+          <h3 style="margin:8px 0 6px">APEDA Registered</h3>
+          <p style="font-size:13px;opacity:.9;line-height:1.5">Special APEDA for Rice & Coconut export. Govt. promotion body.</p>
+          <div class="cert-no">RCMC No:<br><b>APEDA/XXXXX*</b><br>Products: Rice, Coconut</div>
+          <button class="cert-btn">Click For Details →</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <p style="text-align:center;font-size:12px;color:#888;margin-top:14px">* Replace * numbers with your real GST / IEC / FSSAI numbers. Buyers trust you more when real numbers are shown.</p>
+</section>
+
+<!-- CERTIFICATE POPUP -->
+<div id="certPopup" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:999;align-items:center;justify-content:center;padding:16px" onclick="if(event.target==this)closeCert()">
+  <div style="background:#fff;max-width:520px;width:100%;border-radius:20px;overflow:hidden">
+    <div id="certPopupContent" style="padding:22px"></div>
+    <button onclick="closeCert()" style="width:100%;padding:14px;border:0;background:#0F3D3E;color:#fff;font-weight:800;cursor:pointer">Close ✕</button>
+  </div>
+</div>
+
+<script>
+const CERT_DATA={
+ gst:{t:"🧾 GST Certificate",d:"Goods & Services Tax Registration Certificate.",list:["GSTIN: 37DBWPM9233B1Z8","State: Andhra Pradesh, India","Type: Regular Taxpayer","We provide GST Tax Invoice for every order"]},
+ msme:{t:"🏢 MSME / Udyam Certificate",d:"Udyam Registration - Ministry of MSME, Govt. of India.",list:["Udyam No: UDYAM-AP-12-0127519","Category: Micro / Small Enterprise","Activity: Trading & Export","Benefits: Govt. schemes & buyer trust"]},
+ iec:{t:"🌍 IEC Code - DGFT",d:"Importer Exporter Code - Mandatory for all exports from India.",list:["IEC No: DBWPM9233B","Issued By: DGFT, Ministry of Commerce","Valid: Lifetime","Allows export to UAE, Gulf, EU, Asia, Africa"]},
+ fssai:{t:"🍚 FSSAI License",d:"Food Safety and Standards Authority of India License.",list:["Lic No: 101XXXXXXX*","Category: Food Trading / Export","Products: Rice, Coconut & Agri Products","Hygiene & Lab Tested"]},
+ apeda:{t:"🌾 APEDA Registration",d:"Agricultural & Processed Food Products Export Development Authority.",list:["RCMC No: APEDA/XXXXX*","Products: Basmati Rice, Non-Basmati, Coconut","Govt. body for Agri Export Promotion","Required for Rice export to Gulf / EU"]}
+};
+function openCert(k){
+  const c=CERT_DATA[k];
+  document.getElementById('certPopupContent').innerHTML=`<h2 style="margin:0 0 8px">${c.t}</h2><p style="color:#5A6B74">${c.d}</p><ul style="margin:14px 0;padding-left:18px;line-height:1.8">${c.list.map(x=>`<li>${x}</li>`).join('')}</ul><a href="https://wa.me/919999999999?text=Hi NPV, please send ${c.t} copy" target="_blank" style="display:block;text-align:center;background:#25D366;color:#fff;padding:12px;border-radius:100px;text-decoration:none;font-weight:800">Ask Certificate Copy on WhatsApp →</a>`;
+  document.getElementById('certPopup').style.display='flex';
+}
+function closeCert(){document.getElementById('certPopup').style.display='none'}
+</script>
+<!-- ===== END CERTIFICATES ===== -->
+
+
+<section id="process" class="wrap reveal"><div class="process"><h2>How Export Works With Us</h2><p>Simple 4-step process. No worry about packing, docs or port.</p><div class="steps"><div class="step"><b>01</b><h3 style="margin:10px 0">Share Requirement</h3><p>WhatsApp product, quantity, destination port.</p></div><div class="step"><b>02</b><h3 style="margin:10px 0">Get Quote</h3><p>FOB / CIF price, photos & samples in 2 hours.</p></div><div class="step"><b>03</b><h3 style="margin:10px 0">Quality Check</h3><p>Video inspection, lab report, your label packing.</p></div><div class="step"><b>04</b><h3 style="margin:10px 0">Ship & Docs</h3><p>Container loading, B/L, Health / Phyto certificate.</p></div></div></div></section>
+
+<section id="quote" class="wrap reveal"><div class="quote"><div><h2 style="font-size:40px">Get export price in 2 hours.</h2><p style="color:var(--muted);margin:14px 0 22px">Fill form — we reply on WhatsApp. Price Starts From, final price on today's market.</p><p><b>📍 NPV Global Trading</b><br>Flat No.: 4-316, Undi Mandalam Main Road,<br><b>KOLAMURU, West Godavari AP - 534199</b><br><b>GSTIN: 37DBWPM9233B1Z8</b><br><b>📞 +91 95028 88090</b><br><br><a class="btn" href="https://wa.me/919502888090">Chat on WhatsApp →</a></p></div>
+
+<form id="npvQuoteForm">
+<input id="qName" placeholder="Your Name *" required>
+<input id="qCompany" placeholder="Company / Country *" required>
+<select id="qProduct">
+<option value="">Product Needed *</option>
+<option>Tender Coconut</option>
+<option>Semi-Husked Coconut</option>
+<option>Fully Husked Coconut</option>
+<option>Desiccated Coconut</option>
+<option>Copra / Coconut Oil</option>
+<option>Coconut Water / Shell</option>
+<option>Basmati 1121 Rice</option>
+<option>Basmati 1509 Rice</option>
+<option>IR-64 Rice</option>
+<option>Sona Masoori Rice</option>
+<option>I Want To SELL to NPV</option>
+</select>
+<input id="qQty" placeholder="Quantity - e.g. 1 Container / 25 MT">
+<input id="qPort" placeholder="Destination Port - e.g. Dubai / USA">
+<textarea id="qMsg" rows="3" placeholder="Size, Target Price"></textarea>
+<button class="btn" style="width:100%">Request Quote →</button>
+<p id="qSuccess" style="display:none; text-align:center; color:green; font-weight:bold; margin-top:10px;">✓ Quote Sent! WhatsApp Opening...</p>
+</form>
+</div></section>
+
+<script>
+document.getElementById('npvQuoteForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('qName').value;
+  var company = document.getElementById('qCompany').value;
+  var product = document.getElementById('qProduct').value;
+  var qty = document.getElementById('qQty').value;
+  var port = document.getElementById('qPort').value;
+  var msg = document.getElementById('qMsg').value;
+
+  var text = "Hello NPV Global Trading, New Quote Request:%0A%0A"
+    + "Name: " + name + "%0A"
+    + "Company / Country: " + company + "%0A"
+    + "Product: " + product + "%0A"
+    + "Quantity: " + qty + "%0A"
+    + "Destination Port: " + port + "%0A"
+    + "Size / Target Price: " + msg;
+
+  // EMAIL - Web3Forms - Your Key Added - Goes to mmounica@npvglobaltrading.com
+  fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      access_key: 'd3a53351-cacc-4c07-affb-fe33596d683b',
+      subject: 'New Quote - ' + product + ' - ' + name,
+      from_name: 'NPV Website',
+      Name: name,
+      Company_Country: company,
+      Product: product,
+      Quantity: qty,
+      Destination_Port: port,
+      Message: msg
+    })
+  });
+
+  // WHATSAPP - Goes to 9502888090
+  document.getElementById('qSuccess').style.display = 'block';
+  window.open('https://wa.me/919502888090?text=' + text, '_blank');
+});
+</script>
+
+<footer class="wrap"><span>© 2026 NPV Global Trading • GSTIN 37DBWPM9233B1Z8</span><span>Kolamuru • West Godavari • AP - 534199 • 📞 95028 88090</span></footer>
+
+<!-- POPUP MODAL FOR PRODUCTS -->
+<div class="modal" id="modal" onclick="if(event.target==this) closePopup()"><div class="modal-wrap"><button class="close" onclick="closePopup()">✕</button><div class="modal-box"><img id="mImg" src=""><div class="modal-body"><div class="pill" id="mPill"></div><h2 id="mTitle"></h2><p id="mDesc" style="color:var(--muted)"></p><table class="spec-table" id="mTable"></table><p style="font-size:12px;color:#5A6B74">* Price Starts From — Final price depends on Quality, Quantity, Packing & Season.</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><a class="btn" id="mWhats" href="#" target="_blank">WhatsApp Price →</a><button class="btn btn-outline" onclick="closePopup()">Close</button></div></div></div></div></div>
+
+<!-- BUY POPUP WITH NEXT / PREV -->
+<div id="buyModal" style="position:fixed;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;z-index:400;padding:16px" onclick="if(event.target==this) closeBuyPopup()">
+  <div style="position:relative;width:100%;max-width:720px;background:#fff;border-radius:20px;overflow:hidden;animation:buyPop .35s">
+    <button onclick="closeBuyPopup()" style="position:absolute;top:12px;right:12px;background:#fff;border:none;width:38px;height:38px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3);z-index:6">✕</button>
+    <button class="nav-arrow" style="left:12px" onclick="changeBuy(-1)">‹</button>
+    <button class="nav-arrow" style="right:12px" onclick="changeBuy(1)">›</button>
+    <img id="buyModalImg" src="" style="width:100%;height:420px;object-fit:cover;display:block">
+    <div style="padding:20px;text-align:center">
+      <h3 id="buyModalTitle" style="font-size:24px;margin-bottom:6px">Product</h3>
+      <p id="buyModalDesc" style="color:#5A6B74;font-size:14px"></p>
+      <p style="font-size:12px;color:#999;margin-top:6px">Buying Price Starts From Market Price* — depends on quality & moisture.</p>
+      <p id="buyModalCount" style="font-size:12px;color:#999;margin-top:6px">1 / 5</p>
+      <a href="https://wa.me/919502888090?text=I%20want%20to%20SELL%20my%20products%20to%20NPV" target="_blank" style="display:inline-block;margin-top:10px;background:linear-gradient(135deg,#0E7C6B,#00A88A);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px">I Want To Sell This → WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- WE BUY - ONLY ONE SECTION NOW - 5 PHOTOS - FIXED -->
+<section id="buy" class="wrap reveal"><div class="buy-box"><h2>We Also BUY From Farmers & Traders 🤝</h2><p style="opacity:.85;margin:10px 0 20px">NPV Global Trading - Rice Exporter, Buying Directly From Farmers in West Godavari. No commission. Instant Payment. Buying Price Starts From Today's Market Price* — depends on quality & moisture.</p>
+<div class="buy3d-grid">
+  <div class="buy3d-card" onclick="openBuyPopup(0)"><span class="buy3d-badge">DAILY</span><img src="img/farmers.jpeg" alt="Buying From Farmers"><b>🥥 Buying From Farmers</b><p>Buying Starts From Market Price* • Click to Zoom →</p></div>
+  <div class="buy3d-card" onclick="openBuyPopup(1)"><span class="buy3d-badge">DAILY</span><img src="img/rice.jpeg" alt="Collecting Rice"><b>🍚 Collecting Rice</b><p>Buying Starts From Market Price* • Click to Zoom →</p></div>
+  <div class="buy3d-card" onclick="openBuyPopup(2)"><span class="buy3d-badge" style="background:#7ED6C6">BULK</span><img src="img/loading01.jpeg" alt="Loading Paddy"><b>🍚 Loading Paddy</b><p>Buying Starts From Market Price* • Click to Zoom →</p></div>
+  <div class="buy3d-card" onclick="openBuyPopup(3)"><span class="buy3d-badge" style="background:#7ED6C6">BULK</span><img src="img/loading02.jpeg" alt="Loading Paddy"><b>🍚 Loading Paddy</b><p>Buying Starts From Market Price* • Click to Zoom →</p></div>
+  <div class="buy3d-card" onclick="openBuyPopup(4)"><span class="buy3d-badge">FAIR PRICE</span><img src="img/millpoint.jpeg" alt="Moving to Rice Mill"><b>🚚 Moving to Rice Mill</b><p>Buying Starts From Market Price* • Click to Zoom →</p></div>
+</div>
+<p style="font-size:12px;opacity:.7;margin-top:12px">* Buying Price Starts From — Final buying price depends on Quality, Moisture, Quantity & Market. Call for today's price.</p>
+<a class="btn" style="margin-top:20px" href="https://wa.me/919502888090?text=I%20want%20to%20SELL%20my%20products%20to%20NPV">I Want To Sell → WhatsApp 95028 88090</a></div></section>
+
+<script>
+// 3D TILT - PRODUCTS + BUY
+document.querySelectorAll('.tilt-card, .buy3d-card').forEach(card=>{
+  card.addEventListener('mousemove', e=>{
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left)/r.width - 0.5;
+    const y = (e.clientY - r.top)/r.height - 0.5;
+    card.style.transform = `perspective(900px) rotateY(${x*14}deg) rotateX(${-y*14}deg) translateY(-6px) scale(1.02)`;
+  });
+  card.addEventListener('mouseleave', ()=>{ card.style.transform = `perspective(900px) rotateY(0) rotateX(0)`; });
+});
+const obs = new IntersectionObserver(entries=>{ entries.forEach(en=>{ if(en.isIntersecting) en.target.classList.add('visible'); }); },{threshold:0.15});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// BUY POPUP DATA - FIXED PATHS WITH / NOT \
+const BUY_DATA = [
+  {img:"img/farmers.jpeg", title:"🥥 Buying From Farmers", desc:"We buy directly from farmers in West Godavari. Buying price starts from today's market price. Instant payment."},
+  {img:"img/rice.jpeg", title:"🍚 Collecting Rice", desc:"We collect paddy & rice from farmers & mills. Buying price starts from market price, depends on quality."},
+  {img:"img/loading01.jpeg", title:"🍚 Loading Paddy", desc:"We buy paddy in bulk. Loading at your village. Buying price starts from market price."},
+  {img:"img/loading02.jpeg", title:"🍚 Loading Paddy", desc:"We buy paddy in bulk. Instant payment after loading."},
+  {img:"img/millpoint.jpeg", title:"🚚 Moving to Rice Mill", desc:"Paddy moving to rice mill for processing. We buy paddy & milled rice."},
+];
+let buyIndex = 0;
+function showBuy(i){ buyIndex = (i + BUY_DATA.length) % BUY_DATA.length; const d = BUY_DATA[buyIndex]; document.getElementById('buyModalImg').src = d.img; document.getElementById('buyModalTitle').innerText = d.title; document.getElementById('buyModalDesc').innerText = d.desc; document.getElementById('buyModalCount').innerText = (buyIndex+1) + " / " + BUY_DATA.length; }
+function openBuyPopup(i){ showBuy(i); document.getElementById('buyModal').style.display='flex'; document.body.style.overflow='hidden'; }
+function closeBuyPopup(){ document.getElementById('buyModal').style.display='none'; document.body.style.overflow=''; }
+function changeBuy(n){ showBuy(buyIndex + n); }
+
+// PRODUCT POPUP DATA - PRICE STARTS FROM
+const DATA = {
+  tender:{pill:"🥥 Tender Green Coconut",title:"Tender Green Coconut",desc:"Tender Green Coconut — Sweet water, soft malai, fresh from farm. 800g-1.2kg. Perfect for drinking. Export fresh",img:"img/tenderCoconut.jpg",rows:[["Price","Starts From $0.65 / Pc FOB Vizag*"],["Weight","600 - 900g per pc"],["Water","350 - 450 ml sweet water"],["MOQ","1 Container = 25,000 Pcs"],["Packing","13kg mesh bag / 25kg bag"],["Shelf Life","25-30 days"],["Documents","Phyto, Health, Fumigation"]]},
+  semi:{pill:"🥥 Semi-Husked Coconut",title:"Semi-Husked Coconut - Most Exported",desc:"Partial husk removed. Most popular for Gulf market.  Semi Husked Coconut - Fresh, matured coconuts with outer husk partially removed for easy handling, long storage and export. Sourced directly from farmers in West Godavari, Andhra Pradesh.",img:"img/SemiHusked.jpg",rows:[["Price","Starts From $0.55 / Pc FOB Vizag*"],["Weight","800g - 1.2kg"],["MOQ","1 Container = 28,000 Pcs"],["Packing","25kg mesh bag"],["Shelf Life","45-60 days"]]},
+  fully:{pill:"🥥 Fully Husked Coconut",title:"Fully Husked Brown Coconut",desc:"Brown hard shell, thick kernel. Best for processing.  Fully Husked Coconut - Fresh, matured coconuts with complete outer husk removed, clean brown shell, thick white kernel. Sourced directly from farmers in West Godavari, Andhra Pradesh.",img:"img/FullyHusked.jpg",rows:[["Price","Starts From $0.48 / Pc FOB*"],["Weight","500-700g"],["MOQ","1 Container = 30,000 Pcs"],["Shelf Life","90 days"]]},
+  desiccated:{pill:"🥥 Desiccated Coconut",title:"Desiccated Coconut Powder",desc:"High-fat fine cut, white, no preservatives.  Desiccated Coconut Powder - Made from fresh matured coconut kernel, finely cut, dried and ground. Pure white, natural aroma, no added sugar or preservatives. Sourced and processed in West Godavari, Andhra Pradesh.",img:"img/DesicitedCoconut.jpg",rows:[["Price","Starts From $1,850 / MT FOB*"],["Fat","63-65%"],["Moisture","<3%"],["MOQ","5 MT"],["Packing","25kg food-grade bag"]]},
+  copra:{pill:"🥥 Copra & Oil",title:"Copra & Cold-Pressed Coconut Oil",desc:"Sun-dried copra and cold-pressed edible coconut oil.",img:"img/VerginOil.jpg",rows:[["Price","Starts From Copra $1,450 / MT, Oil $2,100 / MT*"],["Oil Quality","Cold pressed, FFA <0.5%"],["MOQ","5 MT"]]},
+  water:{pill:"🥥 Coconut Water / Shell",title:"Coconut Water, Shell & Coir",desc:"NFC coconut water, shell charcoal, coir pith.  CocoPeat - Natural growing medium made from coconut husk fibre, washed, dried and compressed. Eco-friendly, high water retention, ideal for agriculture, nursery and horticulture. Processed in West Godavari, Andhra Pradesh.",img:"img/CocoPeat.jpg",rows:[["Price","Starts From Custom Quote*"],["MOQ","1 Container"],["Packing","Aseptic / Frozen"]]},
+  basmati1121:{pill:"🍚 Basmati 1121",title:"1121 Basmati Rice - Premium",desc:"Extra-long grain 8.3mm, 2% broken, Sortex cleaned. Aged 1 year. World's longest basmati. Extra-long grain, strong aroma, cooks long, fluffy & non-sticky. No.1 choice for Gulf Biryani.",img:"img/1121.png",rows:[["Grain Length","8.30mm+"],
+    ["Aroma","Strong Natural Basmati"],
+    ["Moisture","< 13%"],
+    ["Broken","< 2%"],
+    ["Purity","95%+"],
+    ["Packing","5kg / 10kg / 25kg / 50kg"],
+    ["MOQ","1 MT"],
+    ["Price","$950 / MT* FOB"],
+    ["Shelf Life","24 Months"]]},
+  basmati1509:{pill:"🍚 Basmati 1509",title:"1509 Basmati Rice",desc:"Long grain basmati with good aroma. Cooks fluffy, soft & non-sticky. Best value premium for biryani & daily use.",img:"img/1509.jpg",rows:[["Grain Length","7.8mm+"],
+    ["Aroma","Good Natural"],
+    ["Moisture","< 13%"],
+    ["Broken","< 2%"],
+    ["Purity","95%+"],
+    ["Packing","5kg / 10kg / 25kg / 50kg"],
+    ["MOQ","1 MT"],
+    ["Price","$950 / MT* FOB"],
+    ["Shelf Life","24 Months"]]},
+  ir64:{pill:"🍚 IR-64 Rice",title:"IR-64 Parboiled Rice",desc:"Parboiled long grain IR64. Cooks firm, fluffy & non-sticky. Perfect for bulk cooking, meals, hotels & export.",img:"img/IR64.jpg",rows:[["Grain Type","Parboiled, Long Grain"],
+    ["Grain Length","6.0mm - 6.5mm"],
+    ["Moisture","< 13%"],
+    ["Broken","< 5%"],
+    ["Purity","95%+"],
+    ["Packing","25kg / 50kg"],
+    ["MOQ","1 MT"],
+    ["Price","$480 / MT* FOB"],
+    ["Shelf Life","24 Months"]]},
+  sona:{pill:"🍚 Sona Masoori",title:"Sona Masoori / Idly Rice",desc:"Light weight, soft & tasty daily-use rice. Cooks fluffy, easy to digest. Most loved in South India & Gulf families.",img:"img/sonarice.jpg",rows:[["Grain Type","Medium, Slender"],
+    ["Grain Length","5.0mm - 5.5mm"],
+    ["Aroma","Mild Natural"],
+    ["Moisture","< 13%"],
+    ["Broken","< 3%"],
+    ["Purity","95%+"],
+    ["Packing","5kg / 10kg / 25kg / 50kg"],
+    ["MOQ","1 MT"],
+    ["Price","$560 / MT* FOB"],
+    ["Shelf Life","24 Months"]]},
+};
+function openPopup(key){ const d = DATA[key]; if(!d) return; document.getElementById('mImg').src = d.img; document.getElementById('mPill').innerText = d.pill; document.getElementById('mTitle').innerText = d.title; document.getElementById('mDesc').innerText = d.desc; document.getElementById('mTable').innerHTML = d.rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join(''); document.getElementById('mWhats').href = `https://wa.me/919502888090?text=I%20want%20price%20for%20${encodeURIComponent(d.title)}`; document.getElementById('modal').classList.add('open'); }
+function closePopup(){ document.getElementById('modal').classList.remove('open'); }
+document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ closePopup(); closeBuyPopup(); } if(e.key==='ArrowRight') changeBuy(1); if(e.key==='ArrowLeft') changeBuy(-1); });
+</script>
+</body>
+</html>
